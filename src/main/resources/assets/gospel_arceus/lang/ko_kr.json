@@ -1,0 +1,16 @@
+{
+  "cobblemon.species.arceus-gospel.name": "복음의 아르세우스",
+  "cobblemon.species.arceus-gospel.desc": "별똥별에서 모은 불꽃이 복음의 모습을 유지한다. 망토의 점은 하늘 너머에서 본 별자리를 그린다.",
+  "cobblemon.ui.pokedex.info.form.arceus-gospel": "복음",
+  "cobblemon.move.astralgospel": "별의 복음",
+  "cobblemon.move.astralgospel.desc": "하얀 별빛을 쏜다. 상대의 특공을 떨어뜨릴 때가 있다.",
+  "cobblemon.move.legendarium": "전설의 서",
+  "cobblemon.move.legendarium.desc": "전설의 포켓몬 전용기 11개 중 하나로 선택한 상대를 무작위로 공격한다.",
+  "cobblemon.move.zenithverdict": "정점의 심판",
+  "cobblemon.move.zenithverdict.desc": "별빛 기둥을 내린다. 상대의 방어와 특방 중 낮은 쪽으로 데미지를 계산한다.",
+  "cobblemon.move.ringbreakedict": "파륜의 칙령",
+  "cobblemon.move.ringbreakedict.desc": "궤도를 베어 데미지를 준 뒤 상대의 능력 상승을 없앤다.",
+  "cobblemon.move.starweavesanctuary": "별빛의 성역",
+  "cobblemon.move.starweavesanctuary.desc": "최대 HP의 1/3을 회복하고 자기 진영의 설치물을 없앤다.",
+  "cobblemon.battle.activate.ringbreakedict": "파륜의 칙령으로 %1$s의 능력 상승이 사라졌다!"
+}

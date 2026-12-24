@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    " G ",
+    "GEG",
+    "MMM"
+  ],
+  "key": {
+    "G": {
+      "item": "minecraft:gold_ingot"
+    },
+    "E": {
+      "item": "minecraft:emerald"
+    },
+    "M": {
+      "item": "empyrean_trial:empyrean_glass"
+    }
+  },
+  "result": {
+    "id": "empyrean_trial:empyrean_waystone",
+    "count": 1
+  }
+}

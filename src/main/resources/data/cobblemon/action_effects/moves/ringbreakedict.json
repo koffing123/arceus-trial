@@ -1,0 +1,117 @@
+{
+  "timeline": [
+    {
+      "type": "sequence",
+      "condition": "q.user.has_aspect('empyrean_trial_boss')",
+      "keyframes": [
+        {
+          "type": "add_holds",
+          "holds": [
+            "effects"
+          ]
+        },
+        {
+          "type": "animation",
+          "animation": [
+            "'ringbreakedict'"
+          ],
+          "delay": 0,
+          "entityCondition": "q.entity.is_user == true"
+        },
+        {
+          "type": "pause",
+          "pause": 1.7179
+        },
+        {
+          "type": "entity_sound",
+          "sound": "'cobblemon:impact.' + q.move.type",
+          "entityCondition": "q.entity.is_user == false && q.missed(q.entity.uuid) == false"
+        },
+        {
+          "type": "remove_holds",
+          "holds": [
+            "effects"
+          ]
+        },
+        {
+          "type": "pause",
+          "pause": 1.9821
+        }
+      ]
+    },
+    {
+      "type": "sequence",
+      "condition": "!(q.user.has_aspect('empyrean_trial_boss'))",
+      "keyframes": [
+        {
+          "type": "add_holds",
+          "holds": [
+            "effects"
+          ]
+        },
+        {
+          "type": "animation",
+          "animation": [
+            "ringbreakedict"
+          ],
+          "delay": 0,
+          "entityCondition": "q.entity.is_user == true"
+        },
+        {
+          "type": "pause",
+          "pause": 0.34
+        },
+        {
+          "type": "entity_particles",
+          "effect": "gospel_arceus:archive_stars",
+          "entityCondition": "q.entity.is_user == true",
+          "locators": [
+            "sacred_flame"
+          ]
+        },
+        {
+          "type": "pause",
+          "pause": 0.3
+        },
+        {
+          "type": "entity_particles",
+          "effect": "gospel_arceus:edict_cut",
+          "entityCondition": "q.entity.is_user == false && q.missed(q.entity.uuid) == false",
+          "locators": [
+            "target"
+          ]
+        },
+        {
+          "type": "pause",
+          "pause": 0.13
+        },
+        {
+          "type": "entity_particles",
+          "effect": "gospel_arceus:edict_shatter",
+          "entityCondition": "q.entity.is_user == false && q.missed(q.entity.uuid) == false",
+          "locators": [
+            "target"
+          ]
+        },
+        {
+          "type": "entity_particles",
+          "effect": "gospel_arceus:edict_fragments",
+          "entityCondition": "q.entity.is_user == false && q.missed(q.entity.uuid) == false",
+          "locators": [
+            "target"
+          ]
+        },
+        {
+          "type": "remove_holds",
+          "holds": [
+            "effects"
+          ]
+        },
+        {
+          "type": "pause",
+          "pause": 0.52
+        }
+      ]
+    }
+  ]
+}

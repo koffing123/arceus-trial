@@ -1,0 +1,22 @@
+{
+  "required": true,
+  "package": "dev.empyrean.trial.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "ArenaExplosionMixin",
+    "FinaleDamageMixin",
+    "OriginAllyPlacementMixin",
+    "PlayerLeaveMixin",
+    "TrialBattleMoveMixin",
+    "TrialBossLifeMixin",
+    "TrialBossPersistenceMixin",
+    "TrialCameraMoveMixin",
+    "TrialPlateEffectsMixin",
+    "TrialPowerSpotMixin",
+    "TrialPokemonHealthMixin",
+    "TrialSpawnGuardMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

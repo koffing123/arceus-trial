@@ -1,0 +1,17 @@
+{
+  "cobblemon.species.arceus-origin.name": "Arceus Origen",
+  "cobblemon.species.arceus-origin.desc": "La luz de su rueda dorada da forma a su cuerpo ancestral. Al descansar la recoge bajo sus tablas.",
+  "cobblemon.ui.pokedex.info.form.arceus-origin": "Origen",
+  "cobblemon.ability.firstprinciple": "Primer principio",
+  "cobblemon.ability.firstprinciple.desc": "Tras resistir un ataque se adapta a su tipo y recibe un 35% menos de ese tipo. Otro tipo cambia la adaptación. Al retirarse se reinicia.",
+  "cobblemon.battle.activate.firstprinciple": "¡%1$s resistió el ataque repetido con Primer principio!",
+  "cobblemon.battle.activate.stillpoint": "¡La barrera de Punto inmóvil de %1$s amortiguó el golpe!",
+  "cobblemon.move.paleverdict": "Veredicto pálido",
+  "cobblemon.move.paleverdict.desc": "Una columna de luz pálida atraviesa Sustituto y las pantallas del equipo.",
+  "cobblemon.move.firmamentfall": "Caída del firmamento",
+  "cobblemon.move.firmamentfall.desc": "Tres oleadas de meteoritos golpean a los rivales adyacentes. El daño se calcula por separado.",
+  "cobblemon.move.worldlinesever": "Corte temporal",
+  "cobblemon.move.worldlinesever.desc": "Corte veloz que gana un 40% de potencia si el objetivo es más rápido.",
+  "cobblemon.move.stillpoint": "Punto inmóvil",
+  "cobblemon.move.stillpoint.desc": "Recupera un tercio de los PS máximos y reduce un 30% el daño del siguiente golpe. La barrera dura hasta el final del próximo turno."
+}

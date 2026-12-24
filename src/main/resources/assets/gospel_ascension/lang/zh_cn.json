@@ -1,0 +1,5 @@
+{
+  "cobblemon.ability.gospelascension": "福音升华",
+  "cobblemon.ability.gospelascension.desc": "只受到攻击伤害。每场一次，扛住效果绝佳的攻击后，下次攻击威力提高25%。濒死时化为满HP的起源阿尔宙斯，本场改用起源招式。",
+  "cobblemon.battle.activate.gospelascension": "%1$s为下一击汇聚星光！"
+}

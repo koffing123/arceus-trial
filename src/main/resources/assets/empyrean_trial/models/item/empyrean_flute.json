@@ -1,0 +1,132 @@
+{
+  "parent": "empyrean_trial:item/empyrean_flute_geometry",
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [
+        40,
+        10,
+        -40
+      ],
+      "translation": [
+        -1.6847,
+        1.3874,
+        -0.4686
+      ],
+      "scale": [
+        0.5768,
+        0.5768,
+        0.5768
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        40,
+        -10,
+        40
+      ],
+      "translation": [
+        1.7367,
+        1.4867,
+        -0.5015
+      ],
+      "scale": [
+        0.5962,
+        0.5962,
+        0.5962
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        18,
+        26,
+        -48
+      ],
+      "translation": [
+        0.2598,
+        -0.1535,
+        0.9368
+      ],
+      "scale": [
+        0.6514,
+        0.6514,
+        0.6514
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        23,
+        -15,
+        48
+      ],
+      "translation": [
+        3.6833,
+        -0.8048,
+        -0.7996
+      ],
+      "scale": [
+        0.6758,
+        0.6758,
+        0.6758
+      ]
+    },
+    "ground": {
+      "rotation": [
+        15,
+        15,
+        45
+      ],
+      "translation": [
+        1.3578,
+        0.7927,
+        -0.9623
+      ],
+      "scale": [
+        0.4461,
+        0.4461,
+        0.4461
+      ]
+    },
+    "gui": {
+      "rotation": [
+        20,
+        28,
+        -38
+      ],
+      "scale": [
+        0.7989,
+        0.7989,
+        0.7989
+      ],
+      "translation": [
+        -1.6175,
+        -2.3626,
+        0.0
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        0,
+        0,
+        -45
+      ],
+      "scale": [
+        0.9277,
+        0.9277,
+        0.9277
+      ],
+      "translation": [
+        -2.0792,
+        -2.1866,
+        0.0
+      ]
+    }
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "empyrean_trial:playing": 1
+      },
+      "model": "empyrean_trial:item/empyrean_flute_playing"
+    }
+  ]
+}

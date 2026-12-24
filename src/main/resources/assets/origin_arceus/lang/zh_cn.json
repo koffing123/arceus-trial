@@ -1,0 +1,17 @@
+{
+  "cobblemon.species.arceus-origin.name": "起源阿尔宙斯",
+  "cobblemon.species.arceus-origin.desc": "金轮中流出的光芒勾勒出远古之躯。休息时，它把光收回石板之下。",
+  "cobblemon.ui.pokedex.info.form.arceus-origin": "起源",
+  "cobblemon.ability.firstprinciple": "第一原理",
+  "cobblemon.ability.firstprinciple.desc": "扛住攻击后适应其属性，同属性伤害降低35%。受到其他属性攻击时改变适应属性，替换下场后重置。",
+  "cobblemon.battle.activate.firstprinciple": "%1$s凭借第一原理抵挡了重复攻击！",
+  "cobblemon.battle.activate.stillpoint": "%1$s的静止点护盾减轻了伤害！",
+  "cobblemon.move.paleverdict": "苍白裁决",
+  "cobblemon.move.paleverdict.desc": "苍白的光柱贯穿替身和墙壁。",
+  "cobblemon.move.firmamentfall": "苍穹坠落",
+  "cobblemon.move.firmamentfall.desc": "三波陨石攻击相邻对手，每波单独计算伤害。",
+  "cobblemon.move.worldlinesever": "世界线斩",
+  "cobblemon.move.worldlinesever.desc": "迅速斩击。对手速度较高时威力提高40%。",
+  "cobblemon.move.stillpoint": "静止点",
+  "cobblemon.move.stillpoint.desc": "回复最大HP的1/3，下次受到的攻击伤害降低30%。护盾持续至下回合结束。"
+}

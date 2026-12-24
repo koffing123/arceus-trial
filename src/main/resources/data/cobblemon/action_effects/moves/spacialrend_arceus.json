@@ -1,0 +1,109 @@
+{
+  "timeline": [
+    {
+      "type": "sequence",
+      "condition": "q.user.has_aspect('empyrean_trial_boss') && q.user.has_aspect('gospel')",
+      "keyframes": [
+        {
+          "type": "add_holds",
+          "holds": [
+            "effects"
+          ]
+        },
+        {
+          "type": "animation",
+          "animation": [
+            "'rite_spacialrend'"
+          ],
+          "delay": 0,
+          "entityCondition": "q.entity.is_user == true"
+        },
+        {
+          "type": "pause",
+          "pause": 2.1093
+        },
+        {
+          "type": "entity_sound",
+          "sound": "'cobblemon:impact.' + q.move.type",
+          "entityCondition": "q.entity.is_user == false && q.missed(q.entity.uuid) == false"
+        },
+        {
+          "type": "remove_holds",
+          "holds": [
+            "effects"
+          ]
+        },
+        {
+          "type": "pause",
+          "pause": 1.5907
+        }
+      ]
+    },
+    {
+      "type": "sequence",
+      "condition": "!(q.user.has_aspect('empyrean_trial_boss') && q.user.has_aspect('gospel'))",
+      "keyframes": [
+        {
+          "type": "sequence",
+          "condition": "q.user.has_aspect('gospel')",
+          "keyframes": [
+            {
+              "type": "add_holds",
+              "holds": [
+                "effects"
+              ]
+            },
+            {
+              "type": "animation",
+              "animation": [
+                "'rite_spacialrend'"
+              ],
+              "delay": 0,
+              "entityCondition": "q.entity.is_user == true"
+            },
+            {
+              "type": "pause",
+              "pause": 0.56
+            },
+            {
+              "type": "entity_particles",
+              "effect": "gospel_arceus:rite_rift",
+              "entityCondition": "q.entity.is_user == false && q.missed(q.entity.uuid) == false",
+              "locators": [
+                "target"
+              ]
+            },
+            {
+              "type": "pause",
+              "pause": 0.11
+            },
+            {
+              "type": "entity_particles",
+              "effect": "gospel_arceus:rite_rift_sparks",
+              "entityCondition": "q.entity.is_user == false && q.missed(q.entity.uuid) == false",
+              "locators": [
+                "target"
+              ]
+            },
+            {
+              "type": "remove_holds",
+              "holds": [
+                "effects"
+              ]
+            },
+            {
+              "type": "pause",
+              "pause": 0.29
+            }
+          ]
+        },
+        {
+          "type": "run_action_effect",
+          "condition": "!(q.user.has_aspect('gospel'))",
+          "actionEffect": "cobblemon:generic_move",
+          "waitForActionEffect": true
+        }
+      ]
+    }
+  ]
+}

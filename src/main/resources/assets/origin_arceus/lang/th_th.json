@@ -1,0 +1,17 @@
+{
+  "cobblemon.species.arceus-origin.name": "อาร์เซอุส ร่างต้นกำเนิด",
+  "cobblemon.species.arceus-origin.desc": "แสงจากวงล้อทองก่อเป็นร่างโบราณ ยามพักจะเก็บแสงไว้ใต้แผ่นป้าย",
+  "cobblemon.ui.pokedex.info.form.arceus-origin": "ต้นกำเนิด",
+  "cobblemon.ability.firstprinciple": "หลักปฐม",
+  "cobblemon.ability.firstprinciple.desc": "เมื่อรอดจากการโจมตี จะปรับตัวลดความเสียหายธาตุนั้น 35% เปลี่ยนตามธาตุที่โดนและรีเซ็ตเมื่อสลับออก",
+  "cobblemon.battle.activate.firstprinciple": "%1$s ต้านท่าซ้ำด้วยหลักปฐม!",
+  "cobblemon.battle.activate.stillpoint": "เกราะจุดนิ่งของ %1$s ลดแรงโจมตี!",
+  "cobblemon.move.paleverdict": "พิพากษาแสงซีด",
+  "cobblemon.move.paleverdict.desc": "เสาแสงซีดทะลุร่างแทนและกำแพงของทีม",
+  "cobblemon.move.firmamentfall": "นภาถล่ม",
+  "cobblemon.move.firmamentfall.desc": "อุกกาบาตสามระลอกโจมตีศัตรูใกล้เคียง คิดความเสียหายแยกแต่ละระลอก",
+  "cobblemon.move.worldlinesever": "ตัดเส้นโลก",
+  "cobblemon.move.worldlinesever.desc": "ฟันรวดเร็ว แรงขึ้น 40% หากเป้าหมายเร็วกว่า",
+  "cobblemon.move.stillpoint": "จุดนิ่ง",
+  "cobblemon.move.stillpoint.desc": "ฟื้น 1/3 ของ HP สูงสุดและลดความเสียหายครั้งถัดไป 30% เกราะอยู่จนจบตาหน้า"
+}

@@ -1,0 +1,16 @@
+{
+  "cobblemon.species.arceus-gospel.name": "Arceus Phúc Âm",
+  "cobblemon.species.arceus-gospel.desc": "Lửa sao băng giữ vững dạng Phúc Âm. Những đốm trên áo choàng vẽ nên chòm sao phía bên kia bầu trời.",
+  "cobblemon.ui.pokedex.info.form.arceus-gospel": "Phúc Âm",
+  "cobblemon.move.astralgospel": "Phúc Âm Tinh Tú",
+  "cobblemon.move.astralgospel.desc": "Bắn lửa sao trắng, có thể hạ Công ĐB của mục tiêu.",
+  "cobblemon.move.legendarium": "Sử Thi Huyền Thoại",
+  "cobblemon.move.legendarium.desc": "Dùng ngẫu nhiên một trong mười một chiêu đặc trưng huyền thoại lên đối thủ đã chọn.",
+  "cobblemon.move.zenithverdict": "Phán Quyết Thiên Đỉnh",
+  "cobblemon.move.zenithverdict.desc": "Gọi cột ánh sao. Sát thương tính theo chỉ số thấp hơn giữa Phòng Thủ và Thủ ĐB của mục tiêu.",
+  "cobblemon.move.ringbreakedict": "Sắc Lệnh Phá Vòng",
+  "cobblemon.move.ringbreakedict.desc": "Chém đứt quỹ đạo, xóa các bậc chỉ số tăng của mục tiêu sau khi gây sát thương.",
+  "cobblemon.move.starweavesanctuary": "Thánh Địa Dệt Sao",
+  "cobblemon.move.starweavesanctuary.desc": "Hồi 1/3 HP tối đa và dọn bẫy vào sân bên mình.",
+  "cobblemon.battle.activate.ringbreakedict": "Sắc Lệnh Phá Vòng xóa chỉ số tăng của %1$s!"
+}

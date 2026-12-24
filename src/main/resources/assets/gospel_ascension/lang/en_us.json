@@ -1,0 +1,5 @@
+{
+  "cobblemon.ability.gospelascension": "Gospel Ascension",
+  "cobblemon.ability.gospelascension.desc": "Takes damage only from attacks. Once per battle, surviving a super-effective hit empowers the next damaging move by 25%. If Gospel would faint, it becomes Origin Arceus at full HP and uses Origin’s moves for the rest of that battle.",
+  "cobblemon.battle.activate.gospelascension": "%1$s gathered starlight for its next attack!"
+}

@@ -1,0 +1,519 @@
+{
+ "_about": "3.8.0 camera shake tables, keyed to animation frames. Each kick: t (clip seconds it lands on), strength (1 = cinematic .3 block jitter / 1.6 deg gameplay rotation), attack (ramp-in s), hold (s), decay (e^-decay*s after the hold), freq (Hz). Boss tables are named after the Bedrock clip and sampled at that clip's current time; escape_* tables are sampled by the escape and dive cinematics. Scaled by cameraShake in config/empyrean_trial.json.",
+ "escape_dive": {
+  "kicks": [
+   {
+    "t": 2.2,
+    "strength": 1.6,
+    "attack": 0,
+    "hold": 0.12,
+    "decay": 3.0,
+    "freq": 8
+   },
+   {
+    "t": 2.62,
+    "strength": 0.45,
+    "attack": 1.1,
+    "hold": 1.08,
+    "decay": 4.5,
+    "freq": 5
+   }
+  ]
+ },
+ "escape_hit": {
+  "kicks": [
+   {
+    "t": 0,
+    "strength": 0.5,
+    "attack": 0.06,
+    "hold": 0,
+    "decay": 3.6,
+    "freq": 7
+   }
+  ]
+ },
+ "escape_roar": {
+  "kicks": [
+   {
+    "t": 0,
+    "strength": 0.22,
+    "attack": 0.2,
+    "hold": 0.15,
+    "decay": 2.6,
+    "freq": 5
+   }
+  ]
+ },
+ "escape_near_miss": {
+  "kicks": [
+   {
+    "t": 0.12,
+    "strength": 0.18,
+    "attack": 0,
+    "hold": 0,
+    "decay": 4.5,
+    "freq": 7
+   }
+  ]
+ },
+ "escape_grab": {
+  "kicks": [
+   {
+    "t": 2.2,
+    "strength": 0.16,
+    "attack": 0,
+    "hold": 0.08,
+    "decay": 5.5,
+    "freq": 7
+   }
+  ]
+ },
+ "animation.arena_flame.arena_earthpower": {
+  "kicks": [
+   {
+    "t": 1.96,
+    "strength": 0.135,
+    "attack": 0.2,
+    "hold": 0,
+    "decay": 8,
+    "freq": 4
+   },
+   {
+    "t": 2.21,
+    "strength": 0.75,
+    "attack": 0,
+    "hold": 0.1,
+    "decay": 4.0,
+    "freq": 8
+   }
+  ]
+ },
+ "animation.arena_flame.arena_solarbeam": {
+  "kicks": [
+   {
+    "t": 2.2,
+    "strength": 0.099,
+    "attack": 0.2,
+    "hold": 0,
+    "decay": 8,
+    "freq": 4
+   },
+   {
+    "t": 2.45,
+    "strength": 0.55,
+    "attack": 0,
+    "hold": 0.1,
+    "decay": 3.0,
+    "freq": 7
+   }
+  ]
+ },
+ "animation.arena_normal.arena_judgment": {
+  "kicks": [
+   {
+    "t": 1.3,
+    "strength": 0.135,
+    "attack": 0.2,
+    "hold": 0,
+    "decay": 8,
+    "freq": 4
+   },
+   {
+    "t": 1.55,
+    "strength": 0.75,
+    "attack": 0,
+    "hold": 0.1,
+    "decay": 3.2,
+    "freq": 7
+   }
+  ]
+ },
+ "animation.arena_normal.arena_extremespeed": {
+  "kicks": [
+   {
+    "t": 1.49,
+    "strength": 0.09,
+    "attack": 0.2,
+    "hold": 0,
+    "decay": 8,
+    "freq": 4
+   },
+   {
+    "t": 1.74,
+    "strength": 0.5,
+    "attack": 0,
+    "hold": 0.1,
+    "decay": 6.0,
+    "freq": 10
+   }
+  ]
+ },
+ "animation.arena_normal.arena_shadowclaw": {
+  "kicks": [
+   {
+    "t": 1.83,
+    "strength": 0.063,
+    "attack": 0.2,
+    "hold": 0,
+    "decay": 8,
+    "freq": 4
+   },
+   {
+    "t": 2.08,
+    "strength": 0.35,
+    "attack": 0,
+    "hold": 0.1,
+    "decay": 6.5,
+    "freq": 10
+   }
+  ]
+ },
+ "animation.arena_gospel.special": {
+  "kicks": [
+   {
+    "t": 1.11,
+    "strength": 0.081,
+    "attack": 0.2,
+    "hold": 0,
+    "decay": 8,
+    "freq": 4
+   },
+   {
+    "t": 1.36,
+    "strength": 0.45,
+    "attack": 0,
+    "hold": 0.1,
+    "decay": 4.0,
+    "freq": 8
+   }
+  ]
+ },
+ "animation.arena_gospel.zenithverdict": {
+  "kicks": [
+   {
+    "t": 1.25,
+    "strength": 0.126,
+    "attack": 0.2,
+    "hold": 0,
+    "decay": 8,
+    "freq": 4
+   },
+   {
+    "t": 1.5,
+    "strength": 0.7,
+    "attack": 0,
+    "hold": 0.1,
+    "decay": 3.2,
+    "freq": 7
+   }
+  ]
+ },
+ "animation.arena_gospel.astralgospel": {
+  "kicks": [
+   {
+    "t": 0.43,
+    "strength": 0.09,
+    "attack": 0.2,
+    "hold": 0,
+    "decay": 8,
+    "freq": 4
+   },
+   {
+    "t": 0.68,
+    "strength": 0.5,
+    "attack": 0,
+    "hold": 0.1,
+    "decay": 3.0,
+    "freq": 6
+   }
+  ]
+ },
+ "animation.arena_origin.special": {
+  "kicks": [
+   {
+    "t": 0.39,
+    "strength": 0.09,
+    "attack": 0.2,
+    "hold": 0,
+    "decay": 8,
+    "freq": 4
+   },
+   {
+    "t": 0.64,
+    "strength": 0.5,
+    "attack": 0,
+    "hold": 0.1,
+    "decay": 3.5,
+    "freq": 7
+   },
+   {
+    "t": 0.71,
+    "strength": 0.054,
+    "attack": 0.2,
+    "hold": 0,
+    "decay": 8,
+    "freq": 4
+   },
+   {
+    "t": 0.96,
+    "strength": 0.3,
+    "attack": 0,
+    "hold": 0.1,
+    "decay": 5.0,
+    "freq": 9
+   }
+  ]
+ },
+ "animation.arena_origin.physical": {
+  "kicks": [
+   {
+    "t": 0.19,
+    "strength": 0.081,
+    "attack": 0.2,
+    "hold": 0,
+    "decay": 8,
+    "freq": 4
+   },
+   {
+    "t": 0.44,
+    "strength": 0.45,
+    "attack": 0,
+    "hold": 0.1,
+    "decay": 6.0,
+    "freq": 10
+   }
+  ]
+ },
+ "animation.arena_origin.origin_distortion": {
+  "kicks": [
+   {
+    "t": 0.89,
+    "strength": 0.072,
+    "attack": 0.2,
+    "hold": 0,
+    "decay": 8,
+    "freq": 4
+   },
+   {
+    "t": 1.14,
+    "strength": 0.4,
+    "attack": 0,
+    "hold": 0.1,
+    "decay": 3.5,
+    "freq": 6
+   },
+   {
+    "t": 2.65,
+    "strength": 0.117,
+    "attack": 0.2,
+    "hold": 0,
+    "decay": 8,
+    "freq": 4
+   },
+   {
+    "t": 2.9,
+    "strength": 0.65,
+    "attack": 0,
+    "hold": 0.1,
+    "decay": 3.0,
+    "freq": 6
+   }
+  ]
+ },
+ "animation.arena_origin.origin_genesis": {
+  "kicks": [
+   {
+    "t": 1.05,
+    "strength": 0.108,
+    "attack": 0.2,
+    "hold": 0,
+    "decay": 8,
+    "freq": 4
+   },
+   {
+    "t": 1.3,
+    "strength": 0.6,
+    "attack": 0,
+    "hold": 0.1,
+    "decay": 3.2,
+    "freq": 7
+   },
+   {
+    "t": 1.5,
+    "strength": 0.081,
+    "attack": 0.2,
+    "hold": 0,
+    "decay": 8,
+    "freq": 4
+   },
+   {
+    "t": 1.75,
+    "strength": 0.45,
+    "attack": 0,
+    "hold": 0.1,
+    "decay": 3.6,
+    "freq": 7
+   }
+  ]
+ },
+ "animation.empyreus_mega.genesislight": {
+  "kicks": [
+   {
+    "t": 0.69,
+    "strength": 0.108,
+    "attack": 0.2,
+    "hold": 0,
+    "decay": 8,
+    "freq": 4
+   },
+   {
+    "t": 0.94,
+    "strength": 0.6,
+    "attack": 0,
+    "hold": 0.1,
+    "decay": 3.2,
+    "freq": 7
+   }
+  ]
+ },
+ "animation.arceus_origin_light.judgment": {
+  "kicks": [
+   {
+    "t": 0.94,
+    "strength": 0.126,
+    "attack": 0.2,
+    "hold": 0,
+    "decay": 8,
+    "freq": 4
+   },
+   {
+    "t": 1.19,
+    "strength": 0.7,
+    "attack": 0,
+    "hold": 0.1,
+    "decay": 3.2,
+    "freq": 7
+   }
+  ]
+ },
+ "animation.arena_origin.origin_unmaking": {
+  "kicks": [
+   {
+    "t": 2.04,
+    "strength": 0.144,
+    "attack": 0.2,
+    "hold": 0,
+    "decay": 8,
+    "freq": 4
+   },
+   {
+    "t": 2.29,
+    "strength": 0.8,
+    "attack": 0,
+    "hold": 0.1,
+    "decay": 2.8,
+    "freq": 6
+   }
+  ]
+ },
+ "animation.arena_origin.origin_convergence": {
+  "kicks": [
+   {
+    "t": 1.64,
+    "strength": 0.09,
+    "attack": 0.2,
+    "hold": 0,
+    "decay": 8,
+    "freq": 4
+   },
+   {
+    "t": 1.89,
+    "strength": 0.5,
+    "attack": 0,
+    "hold": 0.1,
+    "decay": 3.4,
+    "freq": 6
+   }
+  ]
+ },
+ "animation.arena_origin.origin_tide": {
+  "kicks": [
+   {
+    "t": 2.49,
+    "strength": 0.099,
+    "attack": 0.2,
+    "hold": 0,
+    "decay": 8,
+    "freq": 4
+   },
+   {
+    "t": 2.74,
+    "strength": 0.55,
+    "attack": 0,
+    "hold": 0.1,
+    "decay": 3.4,
+    "freq": 7
+   }
+  ]
+ },
+ "animation.arena_origin.judgment": {
+  "kicks": [
+   {
+    "t": 0.92,
+    "strength": 0.126,
+    "attack": 0.2,
+    "hold": 0,
+    "decay": 8,
+    "freq": 4
+   },
+   {
+    "t": 1.17,
+    "strength": 0.7,
+    "attack": 0,
+    "hold": 0.1,
+    "decay": 3.2,
+    "freq": 7
+   }
+  ]
+ },
+ "animation.arena_origin.firmamentfall": {
+  "kicks": [
+   {
+    "t": 0.87,
+    "strength": 0.117,
+    "attack": 0.2,
+    "hold": 0,
+    "decay": 8,
+    "freq": 4
+   },
+   {
+    "t": 1.12,
+    "strength": 0.65,
+    "attack": 0,
+    "hold": 0.1,
+    "decay": 3.4,
+    "freq": 7
+   }
+  ]
+ },
+ "animation.arena_origin.worldlinesever": {
+  "kicks": [
+   {
+    "t": 0.93,
+    "strength": 0.099,
+    "attack": 0.2,
+    "hold": 0,
+    "decay": 8,
+    "freq": 4
+   },
+   {
+    "t": 1.18,
+    "strength": 0.55,
+    "attack": 0,
+    "hold": 0.1,
+    "decay": 3.6,
+    "freq": 7
+   }
+  ]
+ }
+}

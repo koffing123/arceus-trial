@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "empyrean_trial:block/empyrean_waystone"
+  },
+  "facing=east": {
+   "model": "empyrean_trial:block/empyrean_waystone",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "empyrean_trial:block/empyrean_waystone",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "empyrean_trial:block/empyrean_waystone",
+   "y": 270
+  }
+ }
+}

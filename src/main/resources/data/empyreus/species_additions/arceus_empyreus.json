@@ -1,0 +1,56 @@
+{
+  "target": "cobblemon:arceus",
+  "features": [
+    "mega_evolution"
+  ],
+  "forms": [
+    {
+      "name": "Empyreus",
+      "primaryType": "fairy",
+      "maleRatio": -1,
+      "height": 24,
+      "weight": 850,
+      "pokedex": [
+        "cobblemon.species.arceus-empyreus.desc"
+      ],
+      "labels": [
+        "gen4",
+        "mega",
+        "mythical",
+        "custom"
+      ],
+      "aspects": [
+        "mega"
+      ],
+      "abilities": [
+        "throneofheaven"
+      ],
+      "moves": [
+        "1:genesislight",
+        "1:dominionpulse",
+        "1:heavenswrath",
+        "1:seraphiclance",
+        "1:celestialaegis",
+        "1:divineruination",
+        "1:edictofeternity",
+        "1:sanctumnova"
+      ],
+      "baseStats": {
+        "hp": 180,
+        "attack": 210,
+        "defence": 180,
+        "special_attack": 210,
+        "special_defence": 180,
+        "speed": 160
+      },
+      "battleOnly": true,
+      "dynamaxBlocked": true,
+      "baseScale": 2.7,
+      "hitbox": {
+        "width": 0.9,
+        "height": 3.1,
+        "fixed": false
+      }
+    }
+  ]
+}

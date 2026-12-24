@@ -1,0 +1,16 @@
+{
+  "cobblemon.species.arceus-gospel.name": "Gospel Arceus",
+  "cobblemon.species.arceus-gospel.desc": "A flame gathered from fallen stars steadies Arceus in its Gospel form. The points on its mantle trace constellations seen from the far side of the sky.",
+  "cobblemon.ui.pokedex.info.form.arceus-gospel": "Gospel",
+  "cobblemon.move.astralgospel": "Astral Gospel",
+  "cobblemon.move.astralgospel.desc": "Casts a beam of white starfire. This may lower the target’s Sp. Atk.",
+  "cobblemon.move.legendarium": "Legendarium",
+  "cobblemon.move.legendarium.desc": "Calls one of eleven legendary signature attacks at random and aims it at the selected foe.",
+  "cobblemon.move.zenithverdict": "Zenith Verdict",
+  "cobblemon.move.zenithverdict.desc": "Calls down a column of starlight. The damage is calculated against the target’s lower Defense or Sp. Def.",
+  "cobblemon.move.ringbreakedict": "Ringbreak Edict",
+  "cobblemon.move.ringbreakedict.desc": "Cuts through the target’s orbit, removing its positive stat stages after dealing damage.",
+  "cobblemon.move.starweavesanctuary": "Starweave Sanctuary",
+  "cobblemon.move.starweavesanctuary.desc": "Restores one-third of the user’s maximum HP and sweeps entry hazards away from its side.",
+  "cobblemon.battle.activate.ringbreakedict": "Ringbreak Edict removed %1$s's positive stat changes!"
+}

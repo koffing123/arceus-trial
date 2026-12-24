@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "X",
+    "X",
+    "X"
+  ],
+  "key": {
+    "X": {
+      "item": "minecraft:calcite"
+    }
+  },
+  "result": {
+    "id": "empyrean_trial:empyrean_pillar",
+    "count": 3
+  }
+}

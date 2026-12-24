@@ -1,0 +1,17 @@
+{
+  "cobblemon.species.arceus-origin.name": "Origin Arceus",
+  "cobblemon.species.arceus-origin.desc": "The light within its golden wheel flows out to give its ancient frame shape. It withdraws that light beneath its plates when it rests.",
+  "cobblemon.ui.pokedex.info.form.arceus-origin": "Origin",
+  "cobblemon.ability.firstprinciple": "First Principle",
+  "cobblemon.ability.firstprinciple.desc": "After surviving an attack, Origin attunes to its type. Attacks of the attuned type deal 35% less damage. A different hit retunes it, and switching out resets it.",
+  "cobblemon.battle.activate.firstprinciple": "%1$s resisted the repeated attack with First Principle!",
+  "cobblemon.battle.activate.stillpoint": "%1$s's Stillpoint ward softened the hit!",
+  "cobblemon.move.paleverdict": "Pale Verdict",
+  "cobblemon.move.paleverdict.desc": "A pillar of pale light hits through Substitute and team screens.",
+  "cobblemon.move.firmamentfall": "Firmament Fall",
+  "cobblemon.move.firmamentfall.desc": "Three waves of meteors hit adjacent opponents. Each wave deals damage separately.",
+  "cobblemon.move.worldlinesever": "Worldline Sever",
+  "cobblemon.move.worldlinesever.desc": "A fast cut gains 40% power when the target has a higher Speed stat.",
+  "cobblemon.move.stillpoint": "Stillpoint",
+  "cobblemon.move.stillpoint.desc": "Restores one-third of maximum HP and wards the next damaging hit for 30% less damage. The ward lasts through the next turn."
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/outer_stairs",
+  "textures": {
+    "bottom": "empyrean_trial:block/asterion_roof_tile",
+    "side": "empyrean_trial:block/asterion_roof_tile",
+    "top": "empyrean_trial:block/asterion_roof_tile"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "display": {
+    "icon": {"id": "cobblemon:poke_ball"},
+    "title": {"translate": "advancement.empyrean_trial.first_shape"},
+    "description": {"translate": "advancement.empyrean_trial.first_shape.desc"},
+    "background": "minecraft:textures/block/blue_terracotta.png",
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": true
+  },
+  "criteria": {"capture": {"trigger": "minecraft:impossible"}}
+}

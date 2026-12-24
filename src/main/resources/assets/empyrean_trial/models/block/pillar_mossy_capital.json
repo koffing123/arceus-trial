@@ -1,0 +1,7 @@
+{
+  "parent": "empyrean_trial:block/empyrean_pillar_capital",
+  "textures": {
+    "marble": "empyrean_trial:block/pillar_mossy_capital",
+    "particle": "empyrean_trial:block/pillar_mossy_capital"
+  }
+}

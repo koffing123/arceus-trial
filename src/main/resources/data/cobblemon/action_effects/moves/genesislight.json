@@ -1,0 +1,32 @@
+{
+  "timeline": [
+    {
+      "type": "add_holds",
+      "holds": [
+        "effects"
+      ]
+    },
+    {
+      "type": "animation",
+      "animation": [
+        "genesislight",
+        "special"
+      ],
+      "delay": 0
+    },
+    {
+      "type": "pause",
+      "pause": 0.99
+    },
+    {
+      "type": "remove_holds",
+      "holds": [
+        "effects"
+      ]
+    },
+    {
+      "type": "pause",
+      "pause": 1.06
+    }
+  ]
+}

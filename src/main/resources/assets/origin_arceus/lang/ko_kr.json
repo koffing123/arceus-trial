@@ -1,0 +1,17 @@
+{
+  "cobblemon.species.arceus-origin.name": "기원의 아르세우스",
+  "cobblemon.species.arceus-origin.desc": "금빛 고리에서 흐르는 빛이 태고의 몸을 빚는다. 쉴 때는 빛을 플레이트 아래로 거둔다.",
+  "cobblemon.ui.pokedex.info.form.arceus-origin": "기원",
+  "cobblemon.ability.firstprinciple": "제1원리",
+  "cobblemon.ability.firstprinciple.desc": "공격을 버티면 해당 타입에 적응해 같은 타입의 피해가 35% 줄어든다. 다른 타입에 맞으면 적응이 바뀌고 교체하면 초기화된다.",
+  "cobblemon.battle.activate.firstprinciple": "%1$s의 제1원리 덕분에 연속 공격을 버텼다!",
+  "cobblemon.battle.activate.stillpoint": "%1$s의 정지점 보호막이 충격을 줄였다!",
+  "cobblemon.move.paleverdict": "창백한 심판",
+  "cobblemon.move.paleverdict.desc": "창백한 빛기둥으로 대타출동과 장막을 꿰뚫는다.",
+  "cobblemon.move.firmamentfall": "창공 붕괴",
+  "cobblemon.move.firmamentfall.desc": "인접한 상대에게 운석을 세 번 떨어뜨린다. 각 타격은 따로 계산한다.",
+  "cobblemon.move.worldlinesever": "세계선 절단",
+  "cobblemon.move.worldlinesever.desc": "빠르게 벤다. 상대의 스피드가 더 높으면 위력이 40% 오른다.",
+  "cobblemon.move.stillpoint": "정지점",
+  "cobblemon.move.stillpoint.desc": "최대 HP의 1/3을 회복하고 다음 공격의 피해를 30% 줄인다. 보호막은 다음 턴 종료까지 유지된다."
+}

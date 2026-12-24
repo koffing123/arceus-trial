@@ -1,0 +1,32 @@
+{
+  "timeline": [
+    {
+      "type": "add_holds",
+      "holds": [
+        "effects"
+      ]
+    },
+    {
+      "type": "animation",
+      "animation": [
+        "heavenswrath",
+        "physical"
+      ],
+      "delay": 0
+    },
+    {
+      "type": "pause",
+      "pause": 0.55
+    },
+    {
+      "type": "remove_holds",
+      "holds": [
+        "effects"
+      ]
+    },
+    {
+      "type": "pause",
+      "pause": 0.61
+    }
+  ]
+}

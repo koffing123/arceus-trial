@@ -1,0 +1,132 @@
+{
+  "target": "cobblemon:arceus",
+  "forms": [
+    {
+      "height": 32,
+      "weight": 3200,
+      "baseScale": 2,
+      "maleRatio": -1,
+      "baseStats": {
+        "attack": 158,
+        "defence": 148,
+        "hp": 158,
+        "special_attack": 128,
+        "special_defence": 148,
+        "speed": 158
+      },
+      "hitbox": {
+        "fixed": false,
+        "height": 1,
+        "width": 1
+      },
+      "labels": [
+        "gen4",
+        "mythical"
+      ],
+      "name": "Normal Challenge",
+      "primaryType": "normal",
+      "aspects": [
+        "empyrean_trial_boss"
+      ],
+      "abilities": [
+        "empyreanplates"
+      ]
+    },
+    {
+      "height": 32,
+      "weight": 3200,
+      "baseScale": 2,
+      "maleRatio": -1,
+      "baseStats": {
+        "attack": 120,
+        "defence": 125,
+        "hp": 158,
+        "special_attack": 180,
+        "special_defence": 135,
+        "speed": 170
+      },
+      "hitbox": {
+        "fixed": false,
+        "height": 1,
+        "width": 1
+      },
+      "labels": [
+        "gen4",
+        "mythical"
+      ],
+      "name": "Flame Challenge",
+      "primaryType": "fire",
+      "aspects": [
+        "empyrean_trial_boss",
+        "fire-plate"
+      ],
+      "abilities": [
+        "primordialflame"
+      ]
+    },
+    {
+      "height": 32,
+      "weight": 3200,
+      "baseScale": 2,
+      "maleRatio": -1,
+      "baseStats": {
+        "attack": 110,
+        "defence": 155,
+        "hp": 158,
+        "special_attack": 170,
+        "special_defence": 160,
+        "speed": 145
+      },
+      "hitbox": {
+        "fixed": false,
+        "height": 1,
+        "width": 1
+      },
+      "labels": [
+        "gen4",
+        "mythical"
+      ],
+      "name": "Tide Challenge",
+      "primaryType": "water",
+      "aspects": [
+        "empyrean_trial_boss",
+        "water-plate"
+      ],
+      "abilities": [
+        "abyssalpressure"
+      ]
+    },
+    {
+      "height": 32,
+      "weight": 3200,
+      "baseScale": 2,
+      "maleRatio": -1,
+      "baseStats": {
+        "attack": 110,
+        "defence": 170,
+        "hp": 158,
+        "special_attack": 140,
+        "special_defence": 180,
+        "speed": 140
+      },
+      "hitbox": {
+        "fixed": false,
+        "height": 1,
+        "width": 1
+      },
+      "labels": [
+        "gen4",
+        "mythical"
+      ],
+      "name": "Verdant Challenge",
+      "primaryType": "grass",
+      "aspects": [
+        "empyrean_trial_boss",
+        "grass-plate"
+      ],
+      "abilities": [
+        "eternallife"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "timeline": [
+    {
+      "type": "sequence",
+      "condition": "q.user.has_aspect('empyrean_trial_boss')",
+      "keyframes": [
+        {
+          "type": "add_holds",
+          "holds": [
+            "effects"
+          ]
+        },
+        {
+          "type": "animation",
+          "animation": [
+            "'stillpoint'"
+          ],
+          "delay": 0,
+          "entityCondition": "q.entity.is_user == true"
+        },
+        {
+          "type": "pause",
+          "pause": 1.05
+        },
+        {
+          "type": "remove_holds",
+          "holds": [
+            "effects"
+          ]
+        },
+        {
+          "type": "pause",
+          "pause": 1.11
+        }
+      ]
+    },
+    {
+      "type": "sequence",
+      "condition": "!(q.user.has_aspect('empyrean_trial_boss'))",
+      "keyframes": [
+        {
+          "type": "add_holds",
+          "holds": [
+            "effects"
+          ]
+        },
+        {
+          "type": "animation",
+          "animation": [
+            "'stillpoint'"
+          ],
+          "delay": 0,
+          "entityCondition": "q.entity.is_user == true"
+        },
+        {
+          "type": "pause",
+          "pause": 0.14
+        },
+        {
+          "type": "entity_particles",
+          "entityCondition": "q.entity.is_user == true",
+          "locators": [
+            "root"
+          ],
+          "effect": "origin_arceus:stillpoint_floor"
+        },
+        {
+          "type": "entity_particles",
+          "entityCondition": "q.entity.is_user == true",
+          "locators": [
+            "solar_aura"
+          ],
+          "effect": "origin_arceus:stillpoint_lift"
+        },
+        {
+          "type": "pause",
+          "pause": 0.65
+        },
+        {
+          "type": "entity_particles",
+          "entityCondition": "q.entity.is_user == true",
+          "locators": [
+            "solar_aura"
+          ],
+          "effect": "origin_arceus:stillpoint_halo"
+        },
+        {
+          "type": "pause",
+          "pause": 0.47
+        },
+        {
+          "type": "entity_particles",
+          "entityCondition": "q.entity.is_user == true",
+          "locators": [
+            "solar_aura"
+          ],
+          "effect": "origin_arceus:stillpoint_lift"
+        },
+        {
+          "type": "remove_holds",
+          "holds": [
+            "effects"
+          ]
+        },
+        {
+          "type": "pause",
+          "pause": 0.9
+        }
+      ]
+    }
+  ]
+}

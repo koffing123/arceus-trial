@@ -1,0 +1,8 @@
+{
+  "type": "flag",
+  "default": false,
+  "isAspect": true,
+  "keys": [
+    "empyrean_trial_boss"
+  ]
+}

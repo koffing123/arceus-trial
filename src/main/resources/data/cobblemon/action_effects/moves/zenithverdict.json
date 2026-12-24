@@ -1,0 +1,125 @@
+{
+  "timeline": [
+    {
+      "type": "sequence",
+      "condition": "q.user.has_aspect('empyrean_trial_boss')",
+      "keyframes": [
+        {
+          "type": "add_holds",
+          "holds": [
+            "effects"
+          ]
+        },
+        {
+          "type": "animation",
+          "animation": [
+            "'zenithverdict'"
+          ],
+          "delay": 0,
+          "entityCondition": "q.entity.is_user == true"
+        },
+        {
+          "type": "pause",
+          "pause": 1.7939
+        },
+        {
+          "type": "entity_sound",
+          "sound": "'cobblemon:impact.' + q.move.type",
+          "entityCondition": "q.entity.is_user == false && q.missed(q.entity.uuid) == false"
+        },
+        {
+          "type": "remove_holds",
+          "holds": [
+            "effects"
+          ]
+        },
+        {
+          "type": "pause",
+          "pause": 1.9061
+        }
+      ]
+    },
+    {
+      "type": "sequence",
+      "condition": "!(q.user.has_aspect('empyrean_trial_boss'))",
+      "keyframes": [
+        {
+          "type": "add_holds",
+          "holds": [
+            "effects"
+          ]
+        },
+        {
+          "type": "animation",
+          "animation": [
+            "zenithverdict"
+          ],
+          "delay": 0,
+          "entityCondition": "q.entity.is_user == true"
+        },
+        {
+          "type": "pause",
+          "pause": 0.21
+        },
+        {
+          "type": "entity_particles",
+          "effect": "gospel_arceus:solar_retort",
+          "entityCondition": "q.entity.is_user == true",
+          "locators": [
+            "face"
+          ]
+        },
+        {
+          "type": "pause",
+          "pause": 0.29
+        },
+        {
+          "type": "entity_particles",
+          "effect": "gospel_arceus:verdict_lock",
+          "entityCondition": "q.entity.is_user == false && q.missed(q.entity.uuid) == false",
+          "locators": [
+            "target"
+          ]
+        },
+        {
+          "type": "pause",
+          "pause": 0.01
+        },
+        {
+          "type": "entity_particles",
+          "effect": "empyrean_trial:windup_6_gospel_verdict_column",
+          "entityCondition": "q.entity.is_user == false && q.missed(q.entity.uuid) == false",
+          "locators": [
+            "target"
+          ]
+        },
+        {
+          "type": "pause",
+          "pause": 0.3
+        },
+        {
+          "type": "pause",
+          "pause": 0.15
+        },
+        {
+          "type": "entity_particles",
+          "effect": "gospel_arceus:verdict_fragments",
+          "entityCondition": "q.entity.is_user == false && q.missed(q.entity.uuid) == false",
+          "locators": [
+            "target"
+          ]
+        },
+        {
+          "type": "remove_holds",
+          "holds": [
+            "effects"
+          ]
+        },
+        {
+          "type": "pause",
+          "pause": 0.7
+        }
+      ]
+    }
+  ]
+}

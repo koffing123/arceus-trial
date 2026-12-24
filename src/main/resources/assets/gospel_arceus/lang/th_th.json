@@ -1,0 +1,16 @@
+{
+  "cobblemon.species.arceus-gospel.name": "อาร์เซอุส ร่างพระวจนะ",
+  "cobblemon.species.arceus-gospel.desc": "ไฟจากดาวตกคงร่างพระวจนะไว้ จุดบนผ้าคลุมเรียงเป็นกลุ่มดาวจากอีกฟากฟ้า",
+  "cobblemon.ui.pokedex.info.form.arceus-gospel": "พระวจนะ",
+  "cobblemon.move.astralgospel": "พระวจนะดารา",
+  "cobblemon.move.astralgospel.desc": "ยิงเพลิงดาวสีขาว อาจลดพลังโจมตีพิเศษของเป้าหมาย",
+  "cobblemon.move.legendarium": "คัมภีร์ตำนาน",
+  "cobblemon.move.legendarium.desc": "สุ่มหนึ่งในสิบเอ็ดท่าเฉพาะของโปเกมอนในตำนานโจมตีศัตรูที่เลือก",
+  "cobblemon.move.zenithverdict": "พิพากษากลางฟ้า",
+  "cobblemon.move.zenithverdict.desc": "เรียกเสาแสงดาว คำนวณความเสียหายจากค่าที่ต่ำกว่าระหว่างพลังป้องกันและป้องกันพิเศษ",
+  "cobblemon.move.ringbreakedict": "บัญชาทลายวง",
+  "cobblemon.move.ringbreakedict.desc": "ตัดวงโคจรและลบค่าพลังที่เพิ่มขึ้นของเป้าหมายหลังสร้างความเสียหาย",
+  "cobblemon.move.starweavesanctuary": "เขตศักดิ์สิทธิ์ทอดาว",
+  "cobblemon.move.starweavesanctuary.desc": "ฟื้น 1/3 ของ HP สูงสุดและล้างกับดักฝั่งตน",
+  "cobblemon.battle.activate.ringbreakedict": "บัญชาทลายวงลบค่าพลังที่เพิ่มขึ้นของ %1$s!"
+}

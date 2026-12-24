@@ -1,0 +1,1 @@
+{"textures":{"particle":"#t"},"elements":[{"from":[0,0,2],"to":[16,16,10],"faces":{"south":{"texture":"#t","uv":[2.66667,8.0,5.33333,12.0]}}}]}

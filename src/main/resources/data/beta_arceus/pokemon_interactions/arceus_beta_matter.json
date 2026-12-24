@@ -1,0 +1,30 @@
+{
+  "requirements": [
+    {
+      "target": "arceus",
+      "variant": "properties"
+    }
+  ],
+  "interactions": [
+    {
+      "cooldown": "20",
+      "grouping": "beta_arceus:slime_ball",
+      "requirements": [
+        {
+          "itemCondition": "minecraft:slime_ball",
+          "variant": "owner_held_item"
+        }
+      ],
+      "effects": [
+        {
+          "variant": "script",
+          "script": "(q.pokemon.in_battle() || q.pokemon.level < 100) ? { return 0; };\nq.pokemon.has_aspect('beta_matter') ? { q.pokemon.apply('beta_matter=false'); return 1; };\n(q.pokemon.has_aspect('gospel') || q.pokemon.has_aspect('origin_light') || q.pokemon.has_aspect('mega') || q.pokemon.has_aspect('mega_x') || q.pokemon.has_aspect('mega_y') || q.pokemon.has_aspect('mega_z') || !q.pokemon.held_item.is_empty()) ? { return 0; };\nq.pokemon.apply('beta_matter=true');\nreturn 1;"
+        },
+        {
+          "variant": "play_sound",
+          "sound": "minecraft:entity.slime.squish"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "top": "empyrean_trial:block/empyrean_glass",
+    "bottom": "empyrean_trial:block/empyrean_marble_side",
+    "side": "empyrean_trial:block/empyrean_marble_side"
+  }
+}

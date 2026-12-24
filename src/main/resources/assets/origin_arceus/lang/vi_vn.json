@@ -1,0 +1,17 @@
+{
+  "cobblemon.species.arceus-origin.name": "Arceus Khởi Nguyên",
+  "cobblemon.species.arceus-origin.desc": "Ánh sáng từ vòng vàng tạo nên thân hình cổ xưa. Khi nghỉ, nó thu ánh sáng dưới các phiến.",
+  "cobblemon.ui.pokedex.info.form.arceus-origin": "Khởi Nguyên",
+  "cobblemon.ability.firstprinciple": "Nguyên Lý Đầu Tiên",
+  "cobblemon.ability.firstprinciple.desc": "Sống sót sau đòn đánh sẽ thích nghi với hệ đó, giảm 35% sát thương cùng hệ. Đòn hệ khác thay đổi thích nghi. Rời sân sẽ đặt lại.",
+  "cobblemon.battle.activate.firstprinciple": "%1$s dùng Nguyên Lý Đầu Tiên để kháng đòn lặp lại!",
+  "cobblemon.battle.activate.stillpoint": "Lá chắn Điểm Tĩnh của %1$s giảm sát thương!",
+  "cobblemon.move.paleverdict": "Phán Quyết Trắng",
+  "cobblemon.move.paleverdict.desc": "Cột sáng nhạt xuyên qua Thế Thân và màn chắn của đội.",
+  "cobblemon.move.firmamentfall": "Vòm Trời Sụp Đổ",
+  "cobblemon.move.firmamentfall.desc": "Ba đợt thiên thạch đánh đối thủ liền kề. Mỗi đợt tính sát thương riêng.",
+  "cobblemon.move.worldlinesever": "Chém Dòng Thế Giới",
+  "cobblemon.move.worldlinesever.desc": "Chém nhanh. Tăng 40% sức mạnh nếu mục tiêu nhanh hơn.",
+  "cobblemon.move.stillpoint": "Điểm Tĩnh",
+  "cobblemon.move.stillpoint.desc": "Hồi 1/3 HP tối đa và giảm 30% sát thương đòn kế tiếp. Khiên tồn tại đến hết lượt sau."
+}

@@ -1,0 +1,30 @@
+{
+  "requirements": [
+    {
+      "target": "arceus",
+      "variant": "properties"
+    }
+  ],
+  "interactions": [
+    {
+      "cooldown": "20",
+      "grouping": "origin_arceus:nether_star",
+      "requirements": [
+        {
+          "itemCondition": "minecraft:nether_star",
+          "variant": "owner_held_item"
+        }
+      ],
+      "effects": [
+        {
+          "variant": "script",
+          "script": "q.pokemon.in_battle() ? { return 0; };\nq.pokemon.has_aspect('origin_light') ? { q.pokemon.apply('origin_light=false'); return 1; };\n(q.pokemon.has_aspect('beta_matter') || q.pokemon.has_aspect('gospel') || q.pokemon.has_aspect('mega') || q.pokemon.has_aspect('mega_x') || q.pokemon.has_aspect('mega_y') || q.pokemon.has_aspect('mega_z') || !q.pokemon.held_item.is_empty()) ? { return 0; };\nq.pokemon.apply('origin_light=true');\nreturn 1;"
+        },
+        {
+          "variant": "play_sound",
+          "sound": "minecraft:block.beacon.power_select"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SBM",
+    "DNP",
+    "GEG"
+  ],
+  "key": {
+    "S": {
+      "item": "cobblemon:sun_stone"
+    },
+    "B": {
+      "item": "cobblemon:soothe_bell"
+    },
+    "M": {
+      "item": "cobblemon:moon_stone"
+    },
+    "D": {
+      "item": "cobblemon:dragon_scale"
+    },
+    "N": {
+      "item": "minecraft:nether_star"
+    },
+    "P": {
+      "item": "cobblemon:prism_scale"
+    },
+    "G": {
+      "item": "minecraft:gold_ingot"
+    },
+    "E": {
+      "item": "minecraft:echo_shard"
+    }
+  },
+  "result": {
+    "id": "empyrean_trial:empyrean_flute",
+    "count": 1
+  }
+}

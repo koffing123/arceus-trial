@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    "empyrean_trial:empyrean_pillar",
+    "empyrean_trial:empyrean_waystone",
+    "empyrean_trial:asterion_limestone",
+    "empyrean_trial:asterion_ashlar",
+    "empyrean_trial:asterion_column",
+    "empyrean_trial:asterion_flagstone",
+    "empyrean_trial:asterion_frieze",
+    "empyrean_trial:asterion_roof_tile",
+    "empyrean_trial:asterion_ceramic",
+    "empyrean_trial:asterion_roof_stairs",
+    "empyrean_trial:asterion_limestone_stairs",
+    "empyrean_trial:asterion_limestone_slab"
+  ]
+}

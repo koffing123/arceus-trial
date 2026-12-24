@@ -1,0 +1,90 @@
+{
+  "target": "cobblemon:arceus",
+  "forms": [
+    {
+      "name": "Origin",
+      "primaryType": "normal",
+      "secondaryType": "ghost",
+      "abilities": [
+        "firstprinciple"
+      ],
+      "height": 32,
+      "weight": 3200,
+      "baseScale": 1,
+      "maleRatio": -1,
+      "baseStats": {
+        "attack": 120,
+        "defence": 120,
+        "hp": 120,
+        "special_attack": 120,
+        "special_defence": 120,
+        "speed": 120
+      },
+      "hitbox": {
+        "width": 4,
+        "height": 5,
+        "fixed": false
+      },
+      "pokedex": [
+        "cobblemon.species.arceus-origin.desc"
+      ],
+      "labels": [
+        "gen4",
+        "mythical",
+        "custom"
+      ],
+      "aspects": [
+        "origin_light"
+      ],
+      "moves": [
+        "1:paleverdict",
+        "1:firmamentfall",
+        "1:worldlinesever",
+        "1:stillpoint"
+      ]
+    },
+    {
+      "name": "Origin Trial",
+      "primaryType": "normal",
+      "secondaryType": "ghost",
+      "abilities": [
+        "originprinciple"
+      ],
+      "height": 32,
+      "weight": 3200,
+      "baseScale": 2,
+      "maleRatio": -1,
+      "baseStats": {
+        "attack": 150,
+        "defence": 152,
+        "hp": 501,
+        "special_attack": 154,
+        "special_defence": 152,
+        "speed": 142
+      },
+      "hitbox": {
+        "width": 4,
+        "height": 5,
+        "fixed": false
+      },
+      "pokedex": [
+        "cobblemon.species.arceus-origin.desc"
+      ],
+      "labels": [
+        "gen4",
+        "mythical",
+        "custom"
+      ],
+      "aspects": [
+        "origin_light",
+        "empyrean_trial_boss"
+      ],
+      "moves": [
+        "1:paleverdict",
+        "1:firmamentfall",
+        "1:worldlinesever",
+        "1:stillpoint"
+      ]
+    }
+  ]
+}

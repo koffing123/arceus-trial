@@ -1,0 +1,56 @@
+{
+  "target": "cobblemon:arceus",
+  "forms": [
+    {
+      "name": "Beta",
+      "primaryType": "normal",
+      "secondaryType": "water",
+      "abilities": [
+        "gooey"
+      ],
+      "height": 8,
+      "weight": 3200,
+      "baseScale": 0.205,
+      "maleRatio": -1,
+      "baseStats": {
+        "attack": 120,
+        "defence": 120,
+        "hp": 120,
+        "special_attack": 120,
+        "special_defence": 120,
+        "speed": 120
+      },
+      "hitbox": {
+        "width": 2.8,
+        "height": 4.6,
+        "fixed": false
+      },
+      "pokedex": [
+        "cobblemon.species.arceus-beta.desc"
+      ],
+      "labels": [
+        "gen4",
+        "mythical",
+        "custom"
+      ],
+      "aspects": [
+        "beta_matter"
+      ],
+      "evolutions": [
+        {
+          "id": "arceus_beta_emergence",
+          "variant": "level_up",
+          "result": "arceus beta_matter=false",
+          "consumeHeldItem": false,
+          "learnableMoves": [],
+          "requirements": [
+            {
+              "variant": "level",
+              "minLevel": 100
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

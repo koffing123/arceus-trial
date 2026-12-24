@@ -1,0 +1,353 @@
+{
+  "flute": {
+    "sounds": [
+      {
+        "name": "empyrean_trial:flute",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.empyrean_trial.flute"
+  },
+  "dialga_call": {
+    "sounds": [
+      {
+        "name": "empyrean_trial:dialga_call",
+        "attenuation_distance": 96
+      }
+    ]
+  },
+  "palkia_call": {
+    "sounds": [
+      {
+        "name": "empyrean_trial:palkia_call",
+        "attenuation_distance": 96
+      }
+    ]
+  },
+  "giratina_call": {
+    "sounds": [
+      {
+        "name": "empyrean_trial:giratina_call",
+        "attenuation_distance": 96
+      }
+    ]
+  },
+  "gospel_reveal": {
+    "sounds": [
+      {
+        "name": "minecraft:block/beacon/activate",
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "boss.arceus_cry": {
+    "subtitle": "subtitles.empyrean_trial.boss_arceus_cry",
+    "sounds": [
+      {
+        "name": "cobblemon:pokemon/arceus/arceus_cry",
+        "volume": 0.9,
+        "attenuation_distance": 96
+      }
+    ]
+  },
+  "arena_impact_judgment": {
+    "subtitle": "subtitles.empyrean_trial.arena_impact_judgment",
+    "sounds": [
+      {
+        "name": "empyrean_trial:arena/impact/judgment",
+        "volume": 0.87,
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "arena_impact_extreme_speed": {
+    "subtitle": "subtitles.empyrean_trial.arena_impact_extreme_speed",
+    "sounds": [
+      {
+        "name": "empyrean_trial:arena/impact/extreme_speed",
+        "volume": 0.86,
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "arena_impact_shadow_claw": {
+    "subtitle": "subtitles.empyrean_trial.arena_impact_shadow_claw",
+    "sounds": [
+      {
+        "name": "empyrean_trial:arena/impact/shadow_claw",
+        "volume": 0.85,
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "arena_impact_recover": {
+    "subtitle": "subtitles.empyrean_trial.arena_impact_recover",
+    "sounds": [
+      {
+        "name": "empyrean_trial:arena/impact/recover",
+        "volume": 0.66,
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "arena_impact_flamethrower": {
+    "subtitle": "subtitles.empyrean_trial.arena_impact_flamethrower",
+    "sounds": [
+      {
+        "name": "empyrean_trial:arena/impact/flamethrower",
+        "volume": 0.88,
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "arena_impact_earth_power": {
+    "subtitle": "subtitles.empyrean_trial.arena_impact_earth_power",
+    "sounds": [
+      {
+        "name": "empyrean_trial:arena/impact/earth_power",
+        "volume": 0.83,
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "arena_impact_earth_rubble": {
+    "subtitle": "subtitles.empyrean_trial.arena_impact_earth_rubble",
+    "sounds": [
+      {
+        "name": "empyrean_trial:arena/impact/earth_rubble",
+        "volume": 0.76,
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "arena_impact_solar_beam": {
+    "subtitle": "subtitles.empyrean_trial.arena_impact_solar_beam",
+    "sounds": [
+      {
+        "name": "empyrean_trial:arena/impact/solar_beam",
+        "volume": 0.87,
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "arena_impact_will_o_wisp": {
+    "subtitle": "subtitles.empyrean_trial.arena_impact_will_o_wisp",
+    "sounds": [
+      {
+        "name": "empyrean_trial:arena/impact/will_o_wisp",
+        "volume": 0.73,
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "arena_impact_eruption": {
+    "subtitle": "subtitles.empyrean_trial.arena_impact_eruption",
+    "sounds": [
+      {
+        "name": "empyrean_trial:arena/impact/eruption",
+        "volume": 0.8,
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "arena_impact_surf": {
+    "subtitle": "subtitles.empyrean_trial.arena_impact_surf",
+    "sounds": [
+      {
+        "name": "empyrean_trial:arena/impact/surf",
+        "volume": 0.82,
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "arena_impact_ice_beam": {
+    "subtitle": "subtitles.empyrean_trial.arena_impact_ice_beam",
+    "sounds": [
+      {
+        "name": "empyrean_trial:arena/impact/ice_beam",
+        "volume": 0.76,
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "arena_impact_thunder": {
+    "subtitle": "subtitles.empyrean_trial.arena_impact_thunder",
+    "sounds": [
+      {
+        "name": "empyrean_trial:arena/impact/thunder",
+        "volume": 0.83,
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "arena_impact_calm_mind": {
+    "subtitle": "subtitles.empyrean_trial.arena_impact_calm_mind",
+    "sounds": [
+      {
+        "name": "empyrean_trial:arena/impact/calm_mind",
+        "volume": 0.83,
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "arena_impact_energy_ball": {
+    "subtitle": "subtitles.empyrean_trial.arena_impact_energy_ball",
+    "sounds": [
+      {
+        "name": "empyrean_trial:arena/impact/energy_ball",
+        "volume": 0.82,
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "arena_impact_vines": {
+    "subtitle": "subtitles.empyrean_trial.arena_impact_vines",
+    "sounds": [
+      {
+        "name": "empyrean_trial:arena/impact/vines",
+        "volume": 0.82,
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "arena_impact_air_slash": {
+    "subtitle": "subtitles.empyrean_trial.arena_impact_air_slash",
+    "sounds": [
+      {
+        "name": "empyrean_trial:arena/impact/air_slash",
+        "volume": 0.87,
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "arena_impact_giga_drain": {
+    "subtitle": "subtitles.empyrean_trial.arena_impact_giga_drain",
+    "sounds": [
+      {
+        "name": "empyrean_trial:arena/impact/giga_drain",
+        "volume": 0.86,
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "note_0": {
+    "sounds": [
+      "empyrean_trial:note_0"
+    ]
+  },
+  "note_1": {
+    "sounds": [
+      "empyrean_trial:note_1"
+    ]
+  },
+  "note_2": {
+    "sounds": [
+      "empyrean_trial:note_2"
+    ]
+  },
+  "note_3": {
+    "sounds": [
+      "empyrean_trial:note_3"
+    ]
+  },
+  "note_4": {
+    "sounds": [
+      "empyrean_trial:note_4"
+    ]
+  },
+  "note_5": {
+    "sounds": [
+      "empyrean_trial:note_5"
+    ]
+  },
+  "note_6": {
+    "sounds": [
+      "empyrean_trial:note_6"
+    ]
+  },
+  "note_7": {
+    "sounds": [
+      "empyrean_trial:note_7"
+    ]
+  },
+  "note_8": {
+    "sounds": [
+      "empyrean_trial:note_8"
+    ]
+  },
+  "note_9": {
+    "sounds": [
+      "empyrean_trial:note_9"
+    ]
+  },
+  "note_10": {
+    "sounds": [
+      "empyrean_trial:note_10"
+    ]
+  },
+  "note_11": {
+    "sounds": [
+      "empyrean_trial:note_11"
+    ]
+  },
+  "note_12": {
+    "sounds": [
+      "empyrean_trial:note_12"
+    ]
+  },
+  "note_13": {
+    "sounds": [
+      "empyrean_trial:note_13"
+    ]
+  },
+  "note_14": {
+    "sounds": [
+      "empyrean_trial:note_14"
+    ]
+  },
+  "note_15": {
+    "sounds": [
+      "empyrean_trial:note_15"
+    ]
+  },
+  "note_16": {
+    "sounds": [
+      "empyrean_trial:note_16"
+    ]
+  },
+  "note_17": {
+    "sounds": [
+      "empyrean_trial:note_17"
+    ]
+  },
+  "note_18": {
+    "sounds": [
+      "empyrean_trial:note_18"
+    ]
+  },
+  "note_19": {
+    "sounds": [
+      "empyrean_trial:note_19"
+    ]
+  },
+  "note_20": {
+    "sounds": [
+      "empyrean_trial:note_20"
+    ]
+  },
+  "note_21": {
+    "sounds": [
+      "empyrean_trial:note_21"
+    ]
+  },
+  "note_22": {
+    "sounds": [
+      "empyrean_trial:note_22"
+    ]
+  },
+  "note_23": {
+    "sounds": [
+      "empyrean_trial:note_23"
+    ]
+  }
+}

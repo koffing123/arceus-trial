@@ -1,0 +1,7 @@
+{
+  "parent": "empyrean_trial:block/empyrean_pillar_base",
+  "textures": {
+    "marble": "empyrean_trial:block/pillar_charred_base",
+    "particle": "empyrean_trial:block/pillar_charred_base"
+  }
+}

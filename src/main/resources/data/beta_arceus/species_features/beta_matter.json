@@ -1,0 +1,8 @@
+{
+  "type": "flag",
+  "keys": [
+    "beta_matter"
+  ],
+  "default": false,
+  "isAspect": true
+}

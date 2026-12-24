@@ -1,0 +1,27 @@
+{
+  "flight_wind": {
+    "sounds": [
+      {
+        "name": "empyrean_finale:cinematic/flight_wind",
+        "preload": true
+      }
+    ]
+  },
+  "cosmic_beam": {
+    "sounds": [
+      {
+        "name": "empyrean_finale:cinematic/cosmic_beam",
+        "preload": true,
+        "attenuation_distance": 128
+      }
+    ]
+  },
+  "empyrean_score": {
+    "sounds": [
+      {
+        "name": "empyrean_finale:cinematic/empyrean_score",
+        "stream": true
+      }
+    ]
+  }
+}

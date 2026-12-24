@@ -1,0 +1,8 @@
+{
+  "type": "flag",
+  "keys": [
+    "origin_light"
+  ],
+  "default": false,
+  "isAspect": true
+}

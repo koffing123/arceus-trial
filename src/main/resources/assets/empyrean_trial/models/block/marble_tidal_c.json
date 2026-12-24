@@ -1,0 +1,8 @@
+{
+  "parent": "empyrean_trial:block/empyrean_glass",
+  "textures": {
+    "top": "empyrean_trial:block/marble_tidal_c",
+    "side": "empyrean_trial:block/marble_tidal_side",
+    "bottom": "empyrean_trial:block/marble_tidal_side"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "X  ",
+    "XX ",
+    "XXX"
+  ],
+  "key": {
+    "X": {
+      "item": "empyrean_trial:empyrean_glass"
+    }
+  },
+  "result": {
+    "id": "empyrean_trial:empyrean_stairs",
+    "count": 4
+  }
+}

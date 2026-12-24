@@ -1,0 +1,18 @@
+{
+  "type": "empyrean_trial:empyrean",
+  "generator": {
+    "type": "minecraft:flat",
+    "settings": {
+      "biome": "empyrean_trial:aether",
+      "lakes": false,
+      "features": false,
+      "structure_overrides": [],
+      "layers": [
+        {
+          "height": 1,
+          "block": "minecraft:air"
+        }
+      ]
+    }
+  }
+}

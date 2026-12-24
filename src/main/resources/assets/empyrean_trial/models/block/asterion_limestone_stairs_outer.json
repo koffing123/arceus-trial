@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/outer_stairs",
+  "textures": {
+    "bottom": "empyrean_trial:block/asterion_limestone",
+    "side": "empyrean_trial:block/asterion_limestone",
+    "top": "empyrean_trial:block/asterion_limestone"
+  }
+}

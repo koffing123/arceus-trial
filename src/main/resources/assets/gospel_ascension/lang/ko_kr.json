@@ -1,0 +1,5 @@
+{
+  "cobblemon.ability.gospelascension": "복음의 승천",
+  "cobblemon.ability.gospelascension.desc": "공격으로만 데미지를 받는다. 배틀 중 한 번, 효과가 굉장한 공격을 버티면 다음 공격의 위력이 25% 오른다. 쓰러질 때 HP가 가득 찬 기원의 아르세우스로 변해 남은 배틀 동안 기원의 기술을 쓴다.",
+  "cobblemon.battle.activate.gospelascension": "%1$s이 다음 공격에 쓸 별빛을 모았다!"
+}

@@ -1,0 +1,16 @@
+{
+  "cobblemon.species.arceus-gospel.name": "Arceus Evangelio",
+  "cobblemon.species.arceus-gospel.desc": "La llama de estrellas caídas estabiliza su forma Evangelio. Los puntos del manto dibujan constelaciones del otro lado del cielo.",
+  "cobblemon.ui.pokedex.info.form.arceus-gospel": "Evangelio",
+  "cobblemon.move.astralgospel": "Evangelio astral",
+  "cobblemon.move.astralgospel.desc": "Lanza un rayo de fuego estelar blanco que puede bajar el At. Esp. del objetivo.",
+  "cobblemon.move.legendarium": "Legendario",
+  "cobblemon.move.legendarium.desc": "Ataca al rival elegido con uno de once movimientos exclusivos de Pokémon legendarios al azar.",
+  "cobblemon.move.zenithverdict": "Veredicto cenital",
+  "cobblemon.move.zenithverdict.desc": "Invoca una columna de luz estelar. Usa la menor de las dos defensas del objetivo para calcular el daño.",
+  "cobblemon.move.ringbreakedict": "Edicto rompearos",
+  "cobblemon.move.ringbreakedict.desc": "Corta la órbita del objetivo y anula sus mejoras de características tras dañarlo.",
+  "cobblemon.move.starweavesanctuary": "Santuario estelar",
+  "cobblemon.move.starweavesanctuary.desc": "Recupera un tercio de los PS máximos y retira las trampas de su lado del campo.",
+  "cobblemon.battle.activate.ringbreakedict": "¡Edicto rompearos anuló las mejoras de %1$s!"
+}

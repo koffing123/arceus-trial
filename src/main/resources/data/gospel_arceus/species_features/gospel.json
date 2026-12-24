@@ -1,0 +1,8 @@
+{
+  "type": "flag",
+  "keys": [
+    "gospel"
+  ],
+  "default": false,
+  "isAspect": true
+}

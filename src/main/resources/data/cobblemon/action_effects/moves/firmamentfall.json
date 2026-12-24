@@ -1,0 +1,202 @@
+{
+  "timeline": [
+    {
+      "type": "sequence",
+      "condition": "q.user.has_aspect('empyrean_trial_boss')",
+      "keyframes": [
+        {
+          "type": "add_holds",
+          "holds": [
+            "effects"
+          ]
+        },
+        {
+          "type": "animation",
+          "animation": [
+            "'firmamentfall'"
+          ],
+          "delay": 0,
+          "entityCondition": "q.entity.is_user == true"
+        },
+        {
+          "type": "pause",
+          "pause": 1.34
+        },
+        {
+          "type": "entity_sound",
+          "sound": "'cobblemon:impact.' + q.move.type",
+          "entityCondition": "q.entity.is_user == false && q.missed(q.entity.uuid) == false"
+        },
+        {
+          "type": "remove_holds",
+          "holds": [
+            "effects"
+          ]
+        },
+        {
+          "type": "pause",
+          "pause": 1.38
+        }
+      ]
+    },
+    {
+      "type": "sequence",
+      "condition": "!(q.user.has_aspect('empyrean_trial_boss'))",
+      "keyframes": [
+        {
+          "type": "add_holds",
+          "holds": [
+            "effects"
+          ]
+        },
+        {
+          "type": "animation",
+          "animation": [
+            "'firmamentfall'"
+          ],
+          "delay": 0,
+          "entityCondition": "q.entity.is_user == true"
+        },
+        {
+          "type": "pause",
+          "pause": 0.39
+        },
+        {
+          "type": "entity_particles",
+          "entityCondition": "q.entity.is_user == false",
+          "locators": [
+            "root"
+          ],
+          "effect": "origin_arceus:firmament_beacons"
+        },
+        {
+          "type": "entity_particles",
+          "entityCondition": "q.entity.is_user == true",
+          "locators": [
+            "root"
+          ],
+          "effect": "origin_arceus:firmament_beacons"
+        },
+        {
+          "type": "pause",
+          "pause": 0.3
+        },
+        {
+          "type": "entity_particles",
+          "entityCondition": "q.entity.is_user == false",
+          "locators": [
+            "root"
+          ],
+          "effect": "origin_arceus:firmament_meteors"
+        },
+        {
+          "type": "pause",
+          "pause": 0.34
+        },
+        {
+          "type": "entity_particles",
+          "entityCondition": "q.entity.is_user == false",
+          "locators": [
+            "root"
+          ],
+          "effect": "origin_arceus:firmament_meteors"
+        },
+        {
+          "type": "entity_particles",
+          "entityCondition": "q.entity.is_user == true",
+          "locators": [
+            "root"
+          ],
+          "effect": "origin_arceus:firmament_meteors"
+        },
+        {
+          "type": "pause",
+          "pause": 0.29
+        },
+        {
+          "type": "entity_particles",
+          "entityCondition": "q.entity.is_user == false && q.missed(q.entity.uuid) == false",
+          "locators": [
+            "root"
+          ],
+          "effect": "origin_arceus:firmament_impact"
+        },
+        {
+          "type": "entity_particles",
+          "entityCondition": "q.entity.is_user == false && q.missed(q.entity.uuid) == false",
+          "locators": [
+            "root"
+          ],
+          "effect": "origin_arceus:firmament_sparks"
+        },
+        {
+          "type": "pause",
+          "pause": 0.04
+        },
+        {
+          "type": "entity_particles",
+          "entityCondition": "q.entity.is_user == false",
+          "locators": [
+            "root"
+          ],
+          "effect": "origin_arceus:firmament_meteors"
+        },
+        {
+          "type": "pause",
+          "pause": 0.3
+        },
+        {
+          "type": "entity_particles",
+          "entityCondition": "q.entity.is_user == false && q.missed(q.entity.uuid) == false",
+          "locators": [
+            "root"
+          ],
+          "effect": "origin_arceus:firmament_impact"
+        },
+        {
+          "type": "entity_particles",
+          "entityCondition": "q.entity.is_user == false && q.missed(q.entity.uuid) == false",
+          "locators": [
+            "root"
+          ],
+          "effect": "origin_arceus:firmament_sparks"
+        },
+        {
+          "type": "pause",
+          "pause": 0.31
+        },
+        {
+          "type": "entity_particles",
+          "entityCondition": "q.entity.is_user == false && q.missed(q.entity.uuid) == false",
+          "locators": [
+            "root"
+          ],
+          "effect": "origin_arceus:firmament_impact"
+        },
+        {
+          "type": "entity_sound",
+          "sound": "'cobblemon:impact.' + q.move.type",
+          "entityCondition": "q.entity.is_user == false && q.missed(q.entity.uuid) == false"
+        },
+        {
+          "type": "entity_particles",
+          "entityCondition": "q.entity.is_user == false && q.missed(q.entity.uuid) == false",
+          "locators": [
+            "root"
+          ],
+          "effect": "origin_arceus:firmament_sparks"
+        },
+        {
+          "type": "remove_holds",
+          "holds": [
+            "effects"
+          ]
+        },
+        {
+          "type": "pause",
+          "pause": 0.75
+        }
+      ]
+    }
+  ]
+}

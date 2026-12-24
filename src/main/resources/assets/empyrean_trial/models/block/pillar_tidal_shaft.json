@@ -1,0 +1,7 @@
+{
+  "parent": "empyrean_trial:block/empyrean_pillar_shaft",
+  "textures": {
+    "marble": "empyrean_trial:block/pillar_tidal_shaft",
+    "particle": "empyrean_trial:block/pillar_tidal_shaft"
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "timeline": [
+    {
+      "type": "sequence",
+      "condition": "q.user.has_aspect('empyrean_trial_boss')",
+      "keyframes": [
+        {
+          "type": "add_holds",
+          "holds": [
+            "effects"
+          ]
+        },
+        {
+          "type": "animation",
+          "animation": [
+            "'astralgospel'"
+          ],
+          "delay": 0,
+          "entityCondition": "q.entity.is_user == true"
+        },
+        {
+          "type": "pause",
+          "pause": 0.92
+        },
+        {
+          "type": "entity_sound",
+          "sound": "'cobblemon:impact.' + q.move.type",
+          "entityCondition": "q.entity.is_user == false && q.missed(q.entity.uuid) == false"
+        },
+        {
+          "type": "remove_holds",
+          "holds": [
+            "effects"
+          ]
+        },
+        {
+          "type": "pause",
+          "pause": 0.86
+        }
+      ]
+    },
+    {
+      "type": "sequence",
+      "condition": "!(q.user.has_aspect('empyrean_trial_boss'))",
+      "keyframes": [
+        {
+          "type": "add_holds",
+          "holds": [
+            "effects"
+          ]
+        },
+        {
+          "type": "animation",
+          "animation": [
+            "astralgospel"
+          ],
+          "delay": 0,
+          "entityCondition": "q.entity.is_user == true"
+        },
+        {
+          "type": "pause",
+          "pause": 0.4
+        },
+        {
+          "type": "entity_particles",
+          "effect": "gospel_arceus:solar_retort",
+          "entityCondition": "q.entity.is_user == true",
+          "locators": [
+            "sacred_flame"
+          ]
+        },
+        {
+          "type": "pause",
+          "pause": 0.5
+        },
+        {
+          "type": "entity_particles",
+          "effect": "gospel_arceus:solar_embers",
+          "entityCondition": "q.entity.is_user == false && q.missed(q.entity.uuid) == false",
+          "locators": [
+            "target"
+          ]
+        },
+        {
+          "type": "remove_holds",
+          "holds": [
+            "effects"
+          ]
+        },
+        {
+          "type": "pause",
+          "pause": 0.46
+        }
+      ]
+    }
+  ]
+}

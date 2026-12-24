@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "id": "empyrean_trial",
+  "version": "${version}",
+  "name": "Arceus Trial",
+  "authors": ["kimtoni"],
+  "license": "All Rights Reserved",
+  "icon": "assets/empyrean_trial/icon.png",
+  "description": "Climb the marble stairway, survive the trials of the plates and challenge Arceus above the storm.",
+  "environment": "*",
+  "entrypoints": {
+    "modmenu": ["dev.empyrean.trial.client.TrialModMenu"],
+    "main": [
+      "dev.empyrean.trial.ascension.Ascension",
+      "dev.empyrean.trial.TrialMod",
+      "dev.empyrean.trial.PhaseMechanics",
+      "dev.empyrean.trial.OriginFinale",
+      "dev.empyrean.trial.TrialTestCommands",
+      "dev.empyrean.trial.AsterionBlocks",
+      "dev.empyrean.trial.finale.Finale"
+    ],
+    "client": [
+      "dev.empyrean.trial.client.ascension.AscensionClient",
+      "dev.empyrean.trial.client.TrialClient",
+      "dev.empyrean.trial.client.PhaseMechanicsClient",
+      "dev.empyrean.trial.client.finale.FinaleClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "fabric-api": "*",
+    "minecraft": "1.21.1",
+    "java": ">=21",
+    "cobblemon": ">=1.8.0",
+    "mega_showdown": ">=1.1.2"
+  },
+  "suggests": {"modmenu": ">=11.0.0"},
+  "mixins": [
+    "empyrean_trial.mixins.json",
+    {
+      "config": "empyrean_trial.client.mixins.json",
+      "environment": "client"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "cobblemon.species.arceus-gospel.name": "福音阿尔宙斯",
+  "cobblemon.species.arceus-gospel.desc": "陨星的火焰让福音形态得以稳定。披风上的光点描绘出苍穹彼端的星座。",
+  "cobblemon.ui.pokedex.info.form.arceus-gospel": "福音",
+  "cobblemon.move.astralgospel": "星界福音",
+  "cobblemon.move.astralgospel.desc": "射出白色星火，有时会降低对手的特攻。",
+  "cobblemon.move.legendarium": "传说之书",
+  "cobblemon.move.legendarium.desc": "随机使出十一种传说专属招式之一攻击指定对手。",
+  "cobblemon.move.zenithverdict": "天顶裁决",
+  "cobblemon.move.zenithverdict.desc": "召下星光之柱，按目标防御和特防中较低的一项计算伤害。",
+  "cobblemon.move.ringbreakedict": "破轮敕令",
+  "cobblemon.move.ringbreakedict.desc": "斩断目标的轨道，造成伤害后清除其能力提升。",
+  "cobblemon.move.starweavesanctuary": "织星圣域",
+  "cobblemon.move.starweavesanctuary.desc": "回复自身最大HP的1/3，清除己方场地的入场陷阱。",
+  "cobblemon.battle.activate.ringbreakedict": "破轮敕令清除了%1$s的能力提升！"
+}

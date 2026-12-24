@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_flute": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "empyrean_trial:empyrean_flute"
+          }
+        ]
+      }
+    },
+    "has_recipe": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {
+        "recipe": "empyrean_trial:celestica_score"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_flute",
+      "has_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "empyrean_trial:celestica_score"
+    ]
+  }
+}

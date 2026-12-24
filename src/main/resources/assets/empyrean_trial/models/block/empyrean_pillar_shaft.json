@@ -1,0 +1,158 @@
+{
+  "textures": {
+    "marble": "empyrean_trial:block/empyrean_pillar",
+    "particle": "empyrean_trial:block/empyrean_pillar"
+  },
+  "elements": [
+    {
+      "from": [
+        3.45,
+        0,
+        3.45
+      ],
+      "to": [
+        12.55,
+        16,
+        12.55
+      ],
+      "faces": {
+        "north": {
+          "texture": "#marble",
+          "uv": [
+            6.0,
+            0.0,
+            10.0,
+            4.0
+          ]
+        },
+        "south": {
+          "texture": "#marble",
+          "uv": [
+            6.0,
+            0.0,
+            10.0,
+            4.0
+          ]
+        },
+        "east": {
+          "texture": "#marble",
+          "uv": [
+            6.0,
+            0.0,
+            10.0,
+            4.0
+          ]
+        },
+        "west": {
+          "texture": "#marble",
+          "uv": [
+            6.0,
+            0.0,
+            10.0,
+            4.0
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        4.35,
+        0,
+        3
+      ],
+      "to": [
+        11.65,
+        16,
+        13
+      ],
+      "faces": {
+        "north": {
+          "texture": "#marble",
+          "uv": [
+            0.0,
+            0.0,
+            6.0,
+            8.0
+          ]
+        },
+        "south": {
+          "texture": "#marble",
+          "uv": [
+            0.0,
+            0.0,
+            6.0,
+            8.0
+          ]
+        },
+        "east": {
+          "texture": "#marble",
+          "uv": [
+            6.0,
+            0.0,
+            10.0,
+            4.0
+          ]
+        },
+        "west": {
+          "texture": "#marble",
+          "uv": [
+            6.0,
+            0.0,
+            10.0,
+            4.0
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        3,
+        0,
+        4.35
+      ],
+      "to": [
+        13,
+        16,
+        11.65
+      ],
+      "faces": {
+        "north": {
+          "texture": "#marble",
+          "uv": [
+            6.0,
+            0.0,
+            10.0,
+            4.0
+          ]
+        },
+        "south": {
+          "texture": "#marble",
+          "uv": [
+            6.0,
+            0.0,
+            10.0,
+            4.0
+          ]
+        },
+        "east": {
+          "texture": "#marble",
+          "uv": [
+            0.0,
+            0.0,
+            6.0,
+            8.0
+          ]
+        },
+        "west": {
+          "texture": "#marble",
+          "uv": [
+            0.0,
+            0.0,
+            6.0,
+            8.0
+          ]
+        }
+      }
+    }
+  ]
+}

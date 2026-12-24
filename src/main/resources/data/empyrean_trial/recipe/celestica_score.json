@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:paper"
+    },
+    {
+      "item": "minecraft:glow_ink_sac"
+    },
+    {
+      "item": "minecraft:amethyst_shard"
+    },
+    {
+      "item": "cobblemon:swift_feather"
+    },
+    {
+      "item": "cobblemon:fire_gem"
+    },
+    {
+      "item": "cobblemon:water_gem"
+    },
+    {
+      "item": "cobblemon:grass_gem"
+    }
+  ],
+  "result": {
+    "id": "empyrean_trial:celestica_score",
+    "count": 1
+  }
+}
