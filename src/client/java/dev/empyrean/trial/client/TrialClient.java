@@ -208,11 +208,13 @@ public final class TrialClient implements ClientModInitializer {
         ClientPlayNetworking.registerGlobalReceiver(TrialPackets.Counter.ID,
             (packet,context)->context.client().execute(()->dev.empyrean.trial.client.fx.CheeseCounterFx.receive(context.client(),packet)));
         ClientPlayConnectionEvents.DISCONNECT.register((handler,client)->client.execute(()->{
+            TrialAmbience.stop(client);
             reset(client);
             HudTips.clear();
             AbilityHud.clear();
         }));
         ClientTickEvents.END_CLIENT_TICK.register(TrialClient::tick);
+        ClientTickEvents.END_CLIENT_TICK.register(TrialAmbience::tick);
     }
 
     public static boolean dialogueOpen() {

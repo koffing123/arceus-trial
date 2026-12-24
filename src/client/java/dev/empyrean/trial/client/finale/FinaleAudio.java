@@ -15,7 +15,6 @@ import net.minecraft.util.Identifier;
 
 final class FinaleAudio {
     private static final Identifier WIND=Finale.id("flight_wind");
-    private static final Identifier SCORE=Finale.id("empyrean_score");
     private static final Identifier BEAM=Finale.id("cosmic_beam");
     private static final Identifier THUNDER=Identifier.of("minecraft","entity.lightning_bolt.thunder");
 
@@ -23,27 +22,6 @@ final class FinaleAudio {
     private static final List<SoundInstance> SOUNDS=new ArrayList<>();
     private static int previousTick=-1;
     private static Wind wind;
-    private static PositionedSoundInstance score;
-
-    static boolean enabled(MinecraftClient client){
-        return dev.empyrean.trial.client.TrialPreferences.get().music()
-            && client.options.getSoundVolume(SoundCategory.MUSIC)>0
-            && client.options.getSoundVolume(SoundCategory.MASTER)>0;
-    }
-
-    static void score(MinecraftClient client){
-        if(!enabled(client) || score!=null && client.getSoundManager().isPlaying(score))return;
-        client.getMusicTracker().stop();
-        score=new PositionedSoundInstance(SCORE,SoundCategory.MUSIC,.84f,1f,SoundInstance.createRandom(),
-            true,0,SoundInstance.AttenuationType.NONE,0,0,0,true);
-        client.getSoundManager().play(score);
-    }
-
-    static void stopScore(MinecraftClient client){
-        if(score==null)return;
-        client.getSoundManager().stop(score);
-        score=null;
-    }
 
     static void tick(MinecraftClient client,boolean flying,int tick){
         if(flying){

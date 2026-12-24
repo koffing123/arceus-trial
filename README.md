@@ -34,7 +34,7 @@ Operators can rehearse the capture without granting rewards with `/arceus_trial 
 
 Use Minecraft 1.21.1, Java 21, Fabric Loader 0.20.1 or later and Fabric API. Install Cobblemon 1.8.0 or later with a matching Fabric build of Mega Showdown (1.1.2 or later) and its required libraries. For Cobblemon 1.8.4, use Mega Showdown 1.4. Use the same Arceus Trial version on both client and server.
 
-**Finale music**, **Cinematic battle camera** and **Plate transformation camera** are independent client settings. All three start off. The only bundled music is ALN’s *anime openings be like (8D Audio)*, which plays during the finale. The flute, cries and combat effects still play with music off. With Mod Menu installed, open **Mods → Arceus Trial → Configure**. You can also use `/arceus_trial_settings` in game. Choose **Done** to save to `config/empyrean_trial_client.json`. The plate camera controls the Fire, Water and Grass orbit shots. The transformations themselves and the later story cinematics always play. If a supported external battle camera is loaded, it handles ordinary battles.
+**Trial music**, **Cinematic battle camera** and **Plate transformation camera** are independent client settings. All three start off. MouseMP3’s *Credits song for my death (Bossfight Remix) [Extended]* loops from the moment you enter the arena, then fades into ALN’s *anime openings be like (8D Audio)* for the finale. After the landing, Retr0’s *Who decided this was the end?* plays in the crater. Cobblemon’s battle themes stay quiet in the trial while this setting is on. The flute, cries and combat effects still play with music off. With Mod Menu installed, open **Mods → Arceus Trial → Configure**. You can also use `/arceus_trial_settings` in game. Choose **Done** to save to `config/empyrean_trial_client.json`. The plate camera controls the Fire, Water and Grass orbit shots. The transformations themselves and the later story cinematics always play. If a supported external battle camera is loaded, it handles ordinary battles.
 
 The trial and summit act as Power Spots. Equip a Dynamax Band and bring a Pokémon with the Gigantamax Factor. Mega Showdown must allow Dynamax, but its global anywhere option can stay off.
 
@@ -42,7 +42,7 @@ English, Simplified Chinese, Traditional Chinese, Spanish, Korean, Thai and Viet
 
 ## Building
 
-This repository has the Java code, game data, language files and block models for Arceus Trial 1.0.0. The textures, sounds and the Pokémon models and animations are not included. They come with the released mod.
+This repository has the Java code, game data, language files and block models for Arceus Trial 1.0.1. The textures, sounds and the Pokémon models and animations are not included. They come with the released mod.
 
 Use Java 21 and run `./gradlew compileClientJava -PinstanceMods=<folder>`. Point `instanceMods` at a Fabric mods folder that has Cobblemon, Mega Showdown, Fabric Language Kotlin and Mod Menu. Without that option it looks in `mods` inside this project.
 

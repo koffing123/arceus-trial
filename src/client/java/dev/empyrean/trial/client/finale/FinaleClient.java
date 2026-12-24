@@ -95,15 +95,15 @@ public final class FinaleClient implements ClientModInitializer {
             (sync,context)->context.client().execute(()->EscapeClient.sync(sync)));
         ClientTickEvents.END_CLIENT_TICK.register(client->{
             if(ArrivalFlight.tick(client) && !active())resetActors(null);
-            if(active() && !FinaleAudio.enabled(client))FinaleAudio.stopScore(client);
+            TrialMusic.tick(client);
             if(active()){
                 if(client.isPaused())return;
                 age++;
                 if(captureAge>=0)captureAge++;
                 if(shot.phase()==FinalePacket.BATTLE){
-                    FinaleAudio.score(client);
+                    TrialMusic.finale(client);
                     var music=BattleMusicController.INSTANCE;
-                    if(FinaleAudio.enabled(client) && music.getMusic()!=null && client.getSoundManager().isPlaying(music.getMusic())){
+                    if(TrialMusic.enabled(client) && music.getMusic()!=null && client.getSoundManager().isPlaying(music.getMusic())){
                         client.getSoundManager().stop(music.getMusic());
                         music.endMusic();
                     }
@@ -126,7 +126,7 @@ public final class FinaleClient implements ClientModInitializer {
                     if(storm && age%97==31)client.world.setLightningTicksLeft(2);
                     return;
                 }
-                if(shot.phase()==FinalePacket.TRANSFORMATION)FinaleAudio.score(client);
+                if(shot.phase()==FinalePacket.TRANSFORMATION)TrialMusic.finale(client);
                 boolean flying=shot.phase()==FinalePacket.FLIGHT;
                 double time=age/20d;
                 float rain=FinaleStorm.rainStrength(flying,time);
@@ -137,10 +137,13 @@ public final class FinaleClient implements ClientModInitializer {
             }else if(client.world==null)clear();
             else {
                 FinaleAudio.reset(client);
-                FinaleAudio.stopScore(client);
+                TrialMusic.endFinale();
             }
         });
-        net.fabricmc.fabric.api.client.networking.v1.ClientPlayConnectionEvents.DISCONNECT.register((handler,client)->client.execute(FinaleClient::clear));
+        net.fabricmc.fabric.api.client.networking.v1.ClientPlayConnectionEvents.DISCONNECT.register((handler,client)->client.execute(()->{
+            TrialMusic.stop(client);
+            clear();
+        }));
         TrialCameraClient.register();
         IntroCinematicClient.register();
         WorldRenderEvents.AFTER_ENTITIES.register(FinaleClient::render);
@@ -216,7 +219,7 @@ public final class FinaleClient implements ClientModInitializer {
             client.world.setLightningTicksLeft(0);
         }
         FinaleAudio.reset(client);
-        FinaleAudio.stopScore(client);
+        TrialMusic.endFinale();
         shot=null;
         captureAge=-1;
         beta=null;
@@ -253,7 +256,7 @@ public final class FinaleClient implements ClientModInitializer {
     }
 
     public static boolean blocksBackgroundMusic(){
-        return active() && FinaleAudio.enabled(MinecraftClient.getInstance());
+        return TrialMusic.playing() || active() && TrialMusic.enabled(MinecraftClient.getInstance());
     }
 
     public static boolean frame(DrawContext draw, float partialTick) {
@@ -299,6 +302,12 @@ public final class FinaleClient implements ClientModInitializer {
     }
 
     public static boolean customWeather() { return active(); }
+
+    static boolean atCrater() { return active() && shot.phase()==FinalePacket.AFTERMATH; }
+
+    public static int ambientPhase() {
+        return active() && !solarHaloAway()?shot.phase():FinalePacket.STOP;
+    }
 
     public static Shot shot(float delta) {
         if(ArrivalFlight.active())return ArrivalFlight.camera(delta);

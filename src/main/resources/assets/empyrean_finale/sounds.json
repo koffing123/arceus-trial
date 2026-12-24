@@ -16,6 +16,22 @@
       }
     ]
   },
+  "arena_score": {
+    "sounds": [
+      {
+        "name": "empyrean_finale:cinematic/arena_score",
+        "stream": true
+      }
+    ]
+  },
+  "crater_score": {
+    "sounds": [
+      {
+        "name": "empyrean_finale:cinematic/crater_score",
+        "stream": true
+      }
+    ]
+  },
   "empyrean_score": {
     "sounds": [
       {

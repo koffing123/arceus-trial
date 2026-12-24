@@ -1,4 +1,22 @@
 {
+  "ambient.sky": {
+    "sounds": [{"name": "empyrean_trial:ambient/sky", "stream": true}]
+  },
+  "ambient.embers": {
+    "sounds": [{"name": "empyrean_trial:ambient/embers", "stream": true}]
+  },
+  "ambient.tide": {
+    "sounds": [{"name": "empyrean_trial:ambient/tide", "stream": true}]
+  },
+  "ambient.leaves": {
+    "sounds": [{"name": "empyrean_trial:ambient/leaves", "stream": true}]
+  },
+  "ambient.veil": {
+    "sounds": [{"name": "empyrean_trial:ambient/veil", "stream": true}]
+  },
+  "ambient.storm": {
+    "sounds": [{"name": "empyrean_trial:ambient/storm", "stream": true}]
+  },
   "flute": {
     "sounds": [
       {

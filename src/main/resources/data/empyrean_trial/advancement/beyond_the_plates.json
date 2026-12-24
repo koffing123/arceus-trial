@@ -1,0 +1,12 @@
+{
+  "display": {
+    "icon": {"id": "empyrean_trial:empyrean_flute"},
+    "title": {"translate": "advancement.empyrean_trial.beyond_the_plates"},
+    "description": {"translate": "advancement.empyrean_trial.beyond_the_plates.desc"},
+    "background": "minecraft:textures/block/blue_terracotta.png",
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {"complete": {"trigger": "minecraft:impossible"}}
+}

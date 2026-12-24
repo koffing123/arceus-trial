@@ -1,9 +1,9 @@
 {
+  "parent": "empyrean_trial:beyond_the_plates",
   "display": {
     "icon": {"id": "cobblemon:poke_ball"},
     "title": {"translate": "advancement.empyrean_trial.first_shape"},
     "description": {"translate": "advancement.empyrean_trial.first_shape.desc"},
-    "background": "minecraft:textures/block/blue_terracotta.png",
     "frame": "challenge",
     "show_toast": true,
     "announce_to_chat": true,

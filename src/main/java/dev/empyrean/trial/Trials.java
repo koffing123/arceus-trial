@@ -451,6 +451,7 @@ public final class Trials {
 
     public static void join(ServerPlayerEntity player) {
         Session s=data.players.get(player.getUuid());
+        if(s!=null && s.awarded)grantTrialClear(player);
         if(s==null || !inside(player) || s.homeward)return;
         IntroChamber.removeLegacy(player.getServerWorld(),s.x());
         if(s.phase==BALM) {
@@ -2048,6 +2049,13 @@ public final class Trials {
         return s!=null && s.summitPending;
     }
 
+    private static void grantTrialClear(ServerPlayerEntity player) {
+        var advancement=player.getServer().getAdvancementLoader().get(TrialMod.id("beyond_the_plates"));
+        var tracker=player.getAdvancementTracker();
+        if(advancement!=null && !tracker.getProgress(advancement).isDone())
+            tracker.grantCriterion(advancement,"complete");
+    }
+
     public static void beginAftermath(ServerPlayerEntity player) {
         beginAftermath(player,false);
     }
@@ -2065,6 +2073,7 @@ public final class Trials {
                 removeBoss(player.getServer(),s);
             }
         }
+        if(!rehearsal && s.rehearsalFrom<0 && s.summitPending)grantTrialClear(player);
         s.phase=AFTERMATH;
         s.page=0;
     }
