@@ -1,0 +1,46 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "All Rights Reserved"
+
+[[mods]]
+modId = "empyrean_trial"
+version = "${version}"
+displayName = "Arceus Trial"
+authors = "kimtoni"
+logoFile = "assets/empyrean_trial/icon.png"
+description = "Climb the marble stairway, survive the trials of the plates and challenge Arceus above the storm."
+
+[[mixins]]
+config = "empyrean_trial.mixins.json"
+[[mixins]]
+config = "empyrean_trial.client.mixins.json"
+[[mixins]]
+config = "empyrean_trial.compat.mixins.json"
+
+[[dependencies.empyrean_trial]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1.214,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.empyrean_trial]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1]"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.empyrean_trial]]
+modId = "cobblemon"
+type = "required"
+versionRange = "[1.8.0,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.empyrean_trial]]
+modId = "mega_showdown"
+type = "required"
+versionRange = "[1.1.2,)"
+ordering = "AFTER"
+side = "BOTH"

@@ -1084,13 +1084,15 @@ public final class Trials {
                 combatVoice(player,"arceus_creation_risen");
             }
         } else if(s.phase==STAIRS&&(s.form==ORIGIN_FORM||s.settleBy!=0)) {
-            if(s.form!=ORIGIN_FORM&&!settled(player,s)) {
+            if(s.settleBy!=0&&!settled(player,s)) {
                 if(tick<s.settleBy)s.beatAt=tick+1;
                 else s.settleBy=0;
                 return;
             }
+            boolean queuedOrigin=s.settleBy!=0 && s.form==ORIGIN_FORM;
             s.settleBy=0;
-            startBattle(player,s);
+            if(queuedOrigin)beginBattleFromDialogue(player,s);
+            else startBattle(player,s);
         }
         saveSoon();
     }
@@ -2003,8 +2005,7 @@ public final class Trials {
         player.setVelocity(0,0,0);
         player.teleport(arena,session.x(),ARENA_Y+1,CHALLENGER_Z+.5,0,0);
         enthrone(player,session,session.form);
-        if(origin) beginBattleFromDialogue(player,session);
-        else startWhenSettled(player,session);
+        startWhenSettled(player,session);
         if (session.battle != null || session.beatAt != 0) {
             save(server);
             return 1;

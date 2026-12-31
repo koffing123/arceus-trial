@@ -1,0 +1,8 @@
+{
+  "required": true,
+  "package": "dev.empyrean.trial.compat.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": ["RespawnMixin", "ServerEntityLoadMixin"],
+  "client": ["ClientEntityLoadMixin", "ModelBakeMixin", "ModelLoaderMixin", "WorldRenderMixin"],
+  "injectors": { "defaultRequire": 1 }
+}

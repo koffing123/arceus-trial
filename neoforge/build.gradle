@@ -1,0 +1,85 @@
+plugins {
+    id 'dev.architectury.loom' version "${loom_version}"
+}
+
+def root = file('..')
+def rootProps = new Properties()
+file('../gradle.properties').withInputStream { rootProps.load(it) }
+
+version = rootProps.mod_version
+group = rootProps.maven_group
+base { archivesName = 'arceus-trial-neoforge' }
+
+repositories {
+    mavenCentral()
+    maven { url = 'https://maven.neoforged.net/releases/' }
+    maven { url = 'https://maven.architectury.dev/' }
+}
+
+loom {
+    silentMojangMappingsLicense()
+    accessWidenerPath = file('src/main/resources/empyrean_trial.accesswidener')
+    mixin {
+        useLegacyMixinAp = true
+        defaultRefmapName = 'empyrean-trial.refmap.json'
+    }
+}
+
+def instanceMods = file(findProperty('instanceMods') ?: 'libs')
+def localJar = { String pattern ->
+    def found = fileTree(instanceMods) { include pattern }.files
+    if (found.isEmpty()) throw new GradleException("No ${pattern} in ${instanceMods}. Set -PinstanceMods to your NeoForge mods folder.")
+    files(found.sort().last())
+}
+
+dependencies {
+    minecraft "com.mojang:minecraft:${minecraft_version}"
+    mappings loom.layered {
+        mappings "net.fabricmc:yarn:${yarn_mappings}:v2"
+        mappings "dev.architectury:yarn-mappings-patch-neoforge:${yarn_patch}"
+    }
+    neoForge "net.neoforged:neoforge:${neoforge_version}"
+    compileOnly 'org.jetbrains.kotlin:kotlin-stdlib:2.2.20'
+    modCompileOnly localJar('Cobblemon-neoforge-*.jar')
+    modCompileOnly localJar('mega_showdown-neoforge-*.jar')
+}
+
+def sharedJava = tasks.register('sharedJava', Sync) {
+    description = 'Copies the mod sources and points the Fabric API imports at compat/.'
+    from("$root/src/main/java")
+    from("$root/src/client/java") { exclude '**/TrialModMenu.java' }
+    into layout.buildDirectory.dir('shared/java')
+    inputs.file('build.gradle')
+    filteringCharset = 'UTF-8'
+    filter { String line ->
+        line.replace('net.fabricmc.', 'dev.empyrean.trial.compat.')
+            .replace('.networkHandler.sendPacket(', '.networkHandler.send(')
+            .replace('net/minecraft/class_2960', 'net/minecraft/resources/ResourceLocation')
+            .replace('net/minecraft/class_4587', 'com/mojang/blaze3d/vertex/PoseStack')
+            .replace('net/minecraft/class_310;', 'net/minecraft/client/Minecraft;')
+    }
+}
+
+sourceSets.main.java.srcDir sharedJava
+
+sourceSets.main.resources.srcDirs "$root/src/main/resources", "$root/src/client/resources"
+
+processResources {
+    exclude 'fabric.mod.json', 'NOTICE.txt', '**/*.log', '**/*.bak', '**/*.tmp', '**/Thumbs.db', '**/.DS_Store'
+    inputs.property 'version', project.version
+    filesMatching('META-INF/neoforge.mods.toml') { expand 'version': inputs.properties.version }
+    filesMatching('*.mixins.json') {
+        filter { String line -> line.replace('"required": true,', '"required": true, "refmap": "empyrean-trial.refmap.json",') }
+    }
+    inputs.file('build.gradle')
+}
+
+java { toolchain { languageVersion = JavaLanguageVersion.of(21) } }
+
+tasks.withType(JavaCompile).configureEach {
+    options.release = 21
+    options.encoding = 'UTF-8'
+    options.compilerArgs << '-Xmaxerrs' << '400'
+}
+
+remapJar { atAccessWideners.add('empyrean_trial.accesswidener') }

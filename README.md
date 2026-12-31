@@ -30,21 +30,51 @@ After your first victory, sneak when opening the flute and play the melody to st
 
 Operators can rehearse the capture without granting rewards with `/arceus_trial test capture`. Use `/arceus_trial test intercept` to preview a successful Solar Collapse interrupt and `/arceus_trial test sunfire` to see the full attack.
 
-## Playing on Fabric
+## Installation
 
-Use Minecraft 1.21.1, Java 21, Fabric Loader 0.20.1 or later and Fabric API. Install Cobblemon 1.8.0 or later with a matching Fabric build of Mega Showdown (1.1.2 or later) and its required libraries. For Cobblemon 1.8.4, use Mega Showdown 1.4. Use the same Arceus Trial version on both client and server.
+Arceus Trial [1.0.2](release/1.0.2/CHANGELOG.md) runs on Minecraft 1.21.1 with Java 21. Install the JAR for your loader on both the client and server.
 
-**Trial music**, **Cinematic battle camera** and **Plate transformation camera** are independent client settings. All three start off. MouseMP3’s *Credits song for my death (Bossfight Remix) [Extended]* loops from the moment you enter the arena, then fades into ALN’s *anime openings be like (8D Audio)* for the finale. After the landing, Retr0’s *Who decided this was the end?* plays in the crater. Cobblemon’s battle themes stay quiet in the trial while this setting is on. The flute, cries and combat effects still play with music off. With Mod Menu installed, open **Mods → Arceus Trial → Configure**. You can also use `/arceus_trial_settings` in game. Choose **Done** to save to `config/empyrean_trial_client.json`. The plate camera controls the Fire, Water and Grass orbit shots. The transformations themselves and the later story cinematics always play. If a supported external battle camera is loaded, it handles ordinary battles.
+| Loader | Minimum version | Tested versions |
+| --- | --- | --- |
+| Fabric | 0.17.2 | 0.17.2 and 0.20.1 |
+| NeoForge | 21.1.214 | 21.1.214 and 21.1.228 |
+
+Install Cobblemon 1.8.0 or later and a matching Mega Showdown build (1.1.2 or later) with their required libraries. Fabric also requires Fabric API. We tested both loaders on dedicated servers with Cobblemon 1.8.4 and Mega Showdown 1.4, using Fabric API 0.116.6 for Fabric.
+
+## Client settings
+
+On NeoForge, open **Mods → Arceus Trial → Config**. On Fabric, open **Mods → Arceus Trial → Configure** with Mod Menu installed. You can also use `/arceus_trial_settings` in game. Choose **Done** to save to `config/empyrean_trial_client.json`.
+
+**Trial music**, **Cinematic battle camera** and **Plate transformation camera** are independent client settings. All three start off. The plate camera controls the Fire, Water and Grass orbit shots. The transformations themselves and the later story cinematics always play. If a supported external battle camera is loaded, it handles ordinary battles.
+
+With trial music enabled, MouseMP3’s *Credits song for my death (Bossfight Remix) [Extended]* loops from the moment you enter the arena, then fades into ALN’s *anime openings be like (8D Audio)* for the finale. After the landing, Retr0’s *Who decided this was the end?* plays in the crater. Cobblemon’s battle themes stay quiet in the trial while this setting is on. The flute, cries and combat effects still play with music off.
 
 The trial and summit act as Power Spots. Equip a Dynamax Band and bring a Pokémon with the Gigantamax Factor. Mega Showdown must allow Dynamax, but its global anywhere option can stay off.
 
 English, Simplified Chinese, Traditional Chinese, Spanish, Korean, Thai and Vietnamese follow the Minecraft language setting.
 
-## Building
+## Compiling the source
 
-This repository has the Java code, game data, language files and block models for Arceus Trial 1.0.1. The textures, sounds and the Pokémon models and animations are not included. They come with the released mod.
+This repository includes the Java code, game data, language files and block models for both loaders. The textures, sounds, Pokémon models and animations come with the released mod and are excluded from this repository. Use the released JAR to play.
 
-Use Java 21 and run `./gradlew compileClientJava -PinstanceMods=<folder>`. Point `instanceMods` at a Fabric mods folder that has Cobblemon, Mega Showdown, Fabric Language Kotlin and Mod Menu. Without that option it looks in `mods` inside this project.
+Use Java 21. Replace each example path with your mods folder. On Windows, use `.\gradlew.bat` in place of `./gradlew`.
+
+### Fabric
+
+Run this from the repository root with the Fabric builds of Cobblemon, Mega Showdown, Fabric Language Kotlin and Mod Menu in the specified folder. Mod Menu is optional when playing.
+
+```sh
+./gradlew compileClientJava -PinstanceMods="/path/to/fabric/mods"
+```
+
+### NeoForge
+
+The NeoForge project shares the Java sources and version from the repository root. Point it at the NeoForge builds of Cobblemon and Mega Showdown.
+
+```sh
+cd neoforge
+./gradlew compileJava -PinstanceMods="/path/to/neoforge/mods"
+```
 
 ## License
 
